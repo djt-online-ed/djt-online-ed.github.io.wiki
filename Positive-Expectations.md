@@ -57,16 +57,16 @@ C - CORRECT mistakes. Fix it! You will be less likely to make the same mistake a
 * Check your answer mathematically and logically. Does it make sense? If you find that a piece of balsa wood weighs 45 tons, you might need to check for mistakes. 
 
 ## When will we use this?
-10. I'm glad you asked. Let's do some word problems!
-9. To avoid falling for misleading [marketing](https://djt-online-ed.github.io/positive/pricefail.jpg), [graphs, and news.](https://djt-online-ed.github.io/positive/graphfail.jpg)
-8. To decrease your dependence on technology. The calculator is only as smart as the user. Some areas of math will always require a human brain (such as proofs).
-7. Scholarships and generously-paying career fields.
-6. For the test, the chapter, the course, and all your future math courses. Learn to add fractions now, save yourself stress later on.
-5. What's your major? What job are you going for? Ask professionals in your field where they use the math you're learning now.
-4. Theoretical math sometimes turns out to have practical uses.
-3. For fun. People used to do math problems recreationally. Why not anymore? Find ways to make a game out of it.
-2. Numbers rule the digital world. Understanding math is crucial to understanding computers and how they affect our lives.
-1. You will never "use" this. People don't lift weights so they'll be prepared should, one day, somebody knock them over on the street and trap them under a barbell. You lift weights so that you can knock over a defensive lineman, or carry your groceries or lift your grandchildren without being sore the next day. You do math exercises so that you can improve your ability to think logically, so that you can be a better lawyer, doctor, architect, or parent. Math is mental weight training. It is a means to an end, (for most people), not an end in itself. - 9th grade algebra teacher, Dean Sherman
+10.I'm glad you asked. Let's do some word problems!
+9.To avoid falling for misleading [marketing](https://djt-online-ed.github.io/positive/pricefail.jpg), [graphs, and news.](https://djt-online-ed.github.io/positive/graphfail.jpg)
+8.To decrease your dependence on technology. The calculator is only as smart as the user. Some areas of math will always require a human brain (such as proofs).
+7.Scholarships and generously-paying career fields.
+6.For the test, the chapter, the course, and all your future math courses. Learn to add fractions now, save yourself stress later on.
+5.What's your major? What job are you going for? Ask professionals in your field where they use the math you're learning now.
+4.Theoretical math sometimes turns out to have practical uses.
+3.For fun. People used to do math problems recreationally. Why not anymore? Find ways to make a game out of it.
+2.Numbers rule the digital world. Understanding math is crucial to understanding computers and how they affect our lives.
+1.**You will never "use" this.** People don't lift weights so they'll be prepared should, one day, somebody knock them over on the street and trap them under a barbell. You lift weights so that you can knock over a defensive lineman, or carry your groceries or lift your grandchildren without being sore the next day. You do math exercises so that you can improve your ability to think logically, so that you can be a better lawyer, doctor, architect, or parent. Math is mental weight training. It is a means to an end, (for most people), not an end in itself. - 9th grade algebra teacher, Dean Sherman
 
 ## What is your mission?
 I was aimless when I was a freshman undergraduate. I was in engineering, but after a year I still had no idea what it was about or what I wanted to do with it. Then I switched to education and stayed there and obtained a Bachelor's Degree in it, because I had a strong desire to make math make sense for as many people as possible. Do you know why you are in college? What is your mission? If you have a mission, you have motivation.
