@@ -1,16 +1,16 @@
 ## How to talk to yourself
 Shad Helmstetter, Ph.D., says in his book [What to say when you talk to yourself](https://www.amazon.com/What-When-Talk-Your-Self/dp/1501171992) that "The brain simply believes what you tell it most. And what you tell it about you, it will create." So why do we continually say negative things to ourselves, and set ourselves up for failure? Much of it comes from our conditioning by others, but with intentional effort we can overcome the habit of negative self-talk by replacing it with positive self-talk -- and it works. Positive self-talk reprograms your subconscious brain and turns you into the person you tell it to be.
 
-Instead of: I'm not a math person.
-Replace with: [I am a math person.](https://djt-online-ed.github.io/positive/mathperson.jpg)
+_Instead of: I'm not a math person._
+_Replace with: [I am a math person.](https://djt-online-ed.github.io/positive/mathperson.jpg)_
 
-Instead of: I don't know.
-Replace with: I may not know everything, but [I can learn anything.](https://www.youtube.com/watch?v=JC82Il2cjqA)
+_Instead of: I don't know._
+_Replace with: I may not know everything, but [I can learn anything.](https://www.youtube.com/watch?v=JC82Il2cjqA)_
 
 I excelled in math from an early age and I was given more challenging material as a result. But in spite of that, I still fell victim to the same trap that affected my peers: I believed that one could only be good at what they were good at "naturally". To this day, this mentality persists and it's an obstacle to me trying and learning new things. The truth is that nobody is naturally good at anything. And if we gave up everything we couldn't do naturally, we would do nothing at all.
 
-Instead of: I won't be able to remember this.
-Replace with: My brain is built for whole libraries of memory. There is plenty of room for all the math I need to remember.
+_Instead of: I won't be able to remember this._
+_Replace with: My brain is built for whole libraries of memory. There is plenty of room for all the math I need to remember._
 
 Don't underestimate the brain! It's immensely powerful. It can remember jingles from 40 years ago and entire sports team rosters. Once information is truly learned, it's permanent. (It's true that test anxiety can cause students to "forget" at the time, but it's not true forgetting. It's a disadvantage to the timed test which unfortunately is hard to work around.)
 
@@ -47,14 +47,14 @@ C - CORRECT mistakes. Fix it! You will be less likely to make the same mistake a
 
 "Word problems", "Story problems", etc, are all Problem Solving, which is an essential skill in life. Life is full of problems, and mathematics is designed to solve some of them. How should I design a soup can so that it holds as much as possible? How fast is my internet connection? What follows are some general tips for problem solving.
 
-*Relax. You've done this before.
-*Draw a picture. This is primarily for physical situations but can also help for abstract ones.
-*Whatever unknown the problem asks for, label it with a variable. Also, label any other important values.
-*Come up with as many mathematical facts as you can relating the variables and givens.
-*Combine these facts.
-*The current section gives you new tools! Use them.
-*However, don't just learn how to use the tool, learn when that new tool is or isn't necessary. A hammer is good for some tasks, but not for turning a screw OR replacing a light bulb.
-*Check your answer mathematically and logically. Does it make sense? If you find that a piece of balsa wood weighs 45 tons, you might need to check for mistakes. 
+* Relax. You've done this before.
+* Draw a picture. This is primarily for physical situations but can also help for abstract ones.
+* Whatever unknown the problem asks for, label it with a variable. Also, label any other important values.
+* Come up with as many mathematical facts as you can relating the variables and givens.
+* Combine these facts.
+* The current section gives you new tools! Use them.
+* However, don't just learn how to use the tool, learn when that new tool is or isn't necessary. A hammer is good for some tasks, but not for turning a screw OR replacing a light bulb.
+* Check your answer mathematically and logically. Does it make sense? If you find that a piece of balsa wood weighs 45 tons, you might need to check for mistakes. 
 
 ## When will we use this?
 10. I'm glad you asked. Let's do some word problems!
