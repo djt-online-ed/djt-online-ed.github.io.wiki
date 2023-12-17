@@ -77,3 +77,22 @@ $(x-5)(x-3) = 0$ which by the zero-product property says one of these two factor
 $x-5=0$ or $x-3=0$
 
 $x=5$ or $x=3$. Both of these answers check.
+
+## When to cross-multiply (almost never)
+
+There is only one situation which “cross-multiplication” is designed for: Solving equations of the form $\dfrac{A}{B}=\dfrac{C}{D}$.
+This results in $AD=BC$, and from there we can solve as usual. Cross multiplication CANNOT be used to add, subtract, multiply, or divide fractions, or anything else -- it was never designed for those situations.
+In fact, cross-multiplication only saves one step. If you're learning algebra for the first time, it's better to simply multiply both sides by one denominator, followed by the other.
+
+## Trigonometric functions
+
+|Expression|Description|Similar expression|Description|
+|---|---|---|---|
+|$\cos(\dfrac{\pi}{4}) = \dfrac{\sqrt{2}}{2}$|A trig fact. Until you are fluent in trigonometry, I recommend that you include parentheses around the argument of the trig function.|$\cos(x) = \dfrac{\sqrt{2}}{2}$|A trig equation to be solved.|
+|$\cos\dfrac{\pi}{4} = \dfrac{\sqrt{2}}{2}$| When the argument of a trig function consists of just one term, it's common to leave the parentheses off. For more terms, we need parentheses to make clear what we mean. For instance, $\cos a+b$ is ambiguous. Do we mean $\cos(a+b)$ or $\cos(a)+b$? By default, the reader will assume the latter. If there are no parentheses, trig is assumed to encompass the first whole term afterward. |$\cos x = \dfrac{\sqrt{2}}{2}$| |
+|$\textcolor{red}{\cos(\dfrac{\sqrt{2}}{2}) \neq \dfrac{\pi}{4}}$| While we _could_ evaluate $\cos(\dfrac{\sqrt{2}}{2})$ (and we would assume $\dfrac{\sqrt{2}}{2}$ to be in radians), such a problem is highly unlikely to arise in practical or even theoretical math, and it certainly doesn't result in $\dfrac{\pi}{4}$.|$\textcolor{red}{\cos \dfrac{\sqrt{2}}{2} \neq x}$| Don't merely "move terms around".|
+|$\textcolor{red}{\dfrac{\pi}{4} \neq \dfrac{\sqrt{2}/2}{\cos}}$| Cosine of what? Trig functions are functions, not variables. They must always have an input, and cannot be moved around unless their input also travels with them. Always write the input, even if there is only one variable involved (usually $x$, $t$, or $\theta$. |$\textcolor{red}{x \neq \dfrac{\sqrt{2}/2}{\cos}}$| |
+|$\textcolor{red}{\dfrac{\pi}{4} \neq \dfrac{\sqrt{2}}{2}}$|This is not true in radians, degrees, or any pair of units. One is the result of the other run through a function, but this doesn't make them equal.|$\textcolor{red}{x \neq \dfrac{\sqrt{2}}{2}}$|We cannot arbitrarily drop any piece of an expression.|
+|$\dfrac{\pi}{4} = \arccos \dfrac{\sqrt{2}}{2}$| What these functions are designed to do:<br> cos(angle) = number <br> arccos(number) = angle <br> The same applies to sin and arcsin, and tan and arctan, and so on for the rest of the trig functions. |$x = \arccos \dfrac{\sqrt{2}}{2}$ <br> $=\dfrac{\pi}{4}$|This is the solution to $\cos x = \dfrac{\sqrt{2}}{2}$ if we limit x to be acute, but in general the equation has infinitely many solutions.|
+
+[Click here to practice trig facts](https://djt-online-ed.github.io/practice/trig.html), and [click here to practice inverse trig facts.](https://djt-online-ed.github.io/practice/invtrig.html)
