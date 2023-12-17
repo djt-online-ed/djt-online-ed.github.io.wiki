@@ -1,1 +1,5 @@
-Maybe a wiki is better than an .io?
+The dream: Something that easily integrates all of the following
+* HTML
+* Markdown
+* LaTeX
+* Javascript
