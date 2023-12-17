@@ -24,12 +24,12 @@ C - CORRECT mistakes. Fix it! You will be less likely to make the same mistake a
 
 ## Big math lessons
 
-*     If you don't know something, look it up in the book. You can always rely on definitions.
-*     One aim of mathematics is a consistent system of laws. Do all rules work together?
-*     Math can be an experimental science. Can we multiply rectangles? What would that look like?
-*     All math can be visualized. Nothing is so abstract that we cannot create a picture of it.
-*     The best mathematicians are lazy. Always look for the easiest correct method.
-*     Mathematics DOES make sense. The biggest obstacle is mathematical notation which, much like the English language, is a hot mess, thrown together over many centuries. But once you get past the symbols and see the concepts, you will see unity and beauty. 
+*If you don't know something, look it up in the book. You can always rely on definitions.
+*One aim of mathematics is a consistent system of laws. Do all rules work together?
+*Math can be an experimental science. Can we multiply rectangles? What would that look like?
+*All math can be visualized. Nothing is so abstract that we cannot create a picture of it.
+*The best mathematicians are lazy. Always look for the easiest correct method.
+*Mathematics DOES make sense. The biggest obstacle is mathematical notation which, much like the English language, is a hot mess, thrown together over many centuries. But once you get past the symbols and see the concepts, you will see unity and beauty. 
 
 ## Quotes
 
@@ -47,14 +47,14 @@ C - CORRECT mistakes. Fix it! You will be less likely to make the same mistake a
 
 "Word problems", "Story problems", etc, are all Problem Solving, which is an essential skill in life. Life is full of problems, and mathematics is designed to solve some of them. How should I design a soup can so that it holds as much as possible? How fast is my internet connection? What follows are some general tips for problem solving.
 
-*     Relax. You've done this before.
-*     Draw a picture. This is primarily for physical situations but can also help for abstract ones.
-*     Whatever unknown the problem asks for, label it with a variable. Also, label any other important values.
-*     Come up with as many mathematical facts as you can relating the variables and givens.
-*     Combine these facts.
-*     The current section gives you new tools! Use them.
-*     However, don't just learn how to use the tool, learn when that new tool is or isn't necessary. A hammer is good for some tasks, but not for turning a screw OR replacing a light bulb.
-*     Check your answer mathematically and logically. Does it make sense? If you find that a piece of balsa wood weighs 45 tons, you might need to check for mistakes. 
+*Relax. You've done this before.
+*Draw a picture. This is primarily for physical situations but can also help for abstract ones.
+*Whatever unknown the problem asks for, label it with a variable. Also, label any other important values.
+*Come up with as many mathematical facts as you can relating the variables and givens.
+*Combine these facts.
+*The current section gives you new tools! Use them.
+*However, don't just learn how to use the tool, learn when that new tool is or isn't necessary. A hammer is good for some tasks, but not for turning a screw OR replacing a light bulb.
+*Check your answer mathematically and logically. Does it make sense? If you find that a piece of balsa wood weighs 45 tons, you might need to check for mistakes. 
 
 ## When will we use this?
 10. I'm glad you asked. Let's do some word problems!
@@ -98,11 +98,11 @@ I do try to provide a list of review problems from the book before every test. T
 
 _"How should I prepare?"_
 
-    Study the objectives. I write all notes, homework, reviews, and tests based on the objectives list in the syllabus. In general, do good study habits. Take breaks, eat snacks, get enough sleep. See the links section below for a site on the specifics of math study habits.
+* Study the objectives. I write all notes, homework, reviews, and tests based on the objectives list in the syllabus. In general, do good study habits. Take breaks, eat snacks, get enough sleep. See the links section below for a site on the specifics of math study habits.
 
-    Budget all of your time. As I say at the start of the semester, the credit hour is not just a number. It indicates how much work you can expect to need to do in order to succeed. A fuller explanation of the credit hour is in the syllabus. Before the semester begins, look at your schedule. If you work full time, take a full time course load, and have family obligations, can you handle it all? Or will one or more of those areas start to suffer?
+* Budget all of your time. As I say at the start of the semester, the credit hour is not just a number. It indicates how much work you can expect to need to do in order to succeed. A fuller explanation of the credit hour is in the syllabus. Before the semester begins, look at your schedule. If you work full time, take a full time course load, and have family obligations, can you handle it all? Or will one or more of those areas start to suffer?
 
-    Don't cram. Cramming does not work, especially not in the math discipline! My math classes are not merely about memorizing facts, they are about learning and practicing processes and sharpening problem-solving skills. The problem for most students is not a lack of time, but a lack of efficiency. Studying for 12 hours solid is an extremely inefficient use of time. You will learn more in less time by studying 1 hour a day each day.
+* Don't cram. Cramming does not work, especially not in the math discipline! My math classes are not merely about memorizing facts, they are about learning and practicing processes and sharpening problem-solving skills. The problem for most students is not a lack of time, but a lack of efficiency. Studying for 12 hours solid is an extremely inefficient use of time. You will learn more in less time by studying 1 hour a day each day.
 
 ## Links
 
