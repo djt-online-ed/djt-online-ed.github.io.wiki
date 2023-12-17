@@ -28,17 +28,52 @@ Here is what you should be able to do easily without a calculator. I take off po
 
 ## When to distribute
 
-As soon as you learn the distributive property, there is the impulse to distribute everything! Sometimes this instinct is correct but not always. Knowing when to distribute can be the difference between 1 point and full points on a problem.
-
-In the order of operations, **Powers (and roots)** come before **Multiplying (and dividing)** which come before **Adding (and subtracting)**. An operation in this chain distributes over the operation immediately after it, but no further.
+One of the most common errors I see from algebra up through Calculus II is distributing. The distributive property is still true, but only for specific circumstances. In the order of operations, **Powers (and roots)** come before **Multiplying (and dividing)** which come before **Adding (and subtracting)**. An operation in this chain distributes over the operation immediately after it, but no further.
 
 |Examples|Rule|
 |---|---|
 |$(a+b)n = an+bn \hspace{1cm} (a-b)n = an-bn$ <br><br> $\dfrac{a+b}{n} = \dfrac{a}{n} + \dfrac{b}{n} \hspace{1cm} \dfrac{a-b}{n} = \dfrac{a}{n} - \dfrac{b}{n}$|Here is the original distributive property you learned: Multiplying distributes over addition. It's worth noting here that denominators don't "split" in this way, that is, $\dfrac{a}{b+c} \neq \dfrac{a}{b} + \dfrac{a}{c}$. To see why, remember that division is just a kind of multiplication. $\dfrac{a+b}{n}$ distributes because it is equal to $(a+b)\frac{1}{n}$, while $\dfrac{a}{b+c}$ becomes $a\dfrac{1}{b+c}$ and there is nothing to distribute.|
 |$(a \cdot b)^n = a^n \cdot b^n \hspace{1cm} \sqrt[n]{a \cdot b} = \sqrt[n]{a} \cdot \sqrt[n]{b}$ <br><br> $(\dfrac{a}{b})^n = \dfrac{a^n}{b^n} \hspace{1cm} \sqrt[n]{\dfrac{a}{b}} = \dfrac{\sqrt[n]{a}}{\sqrt[n]{b}} $|Powers distribute over multiplication.|
+|$\textcolor{red}{(a+b)^n \neq a^n + b^n \hspace{1cm} \sqrt[n]{a+b} \neq \sqrt[n]{a} + \sqrt[n]{b}}$ <br><br> $\textcolor{red}{(a-b)^n \neq a^n - b^n \hspace{1cm} \sqrt[n]{a-b} \neq \sqrt[n]{a} - \sqrt[n]{b}}$|However, powers and roots do NOT distribute over sums and differences! These operations are too far removed. You can prove this to yourself by a counterexample: Is it true that $(3+5)^2=3^2+5^2$ ? Or that $\sqrt{16+9}=\sqrt{16}+\sqrt{9}$? Just one counterexample is enough to prove one of these "theorems" false and unreliable.|
+|$\textcolor{red}{\log(a-b) \neq \log(a) - \log(b) \hspace{1cm} \sin(\dfrac{a}{b}) \neq \dfrac{\sin(a)}{\sin(b)}}$ <br><br> $\textcolor{red}{f(a+b) \neq f(a) + f(b) \hspace{1cm} g(ab) \neq ag(b) \neq g(a)g(b)}$|In general, functions do not distribute over any operation.|
+|$\textcolor{red}{a+(b+c) \neq (a+b) + (a+c) \hspace{1cm} a(bc) \neq (ab)(ac)}$|Operations also do not distribute over themselves.|
+|$(a+b)^2 = a^2 + 2ab + b^2$ <br><br> $(a-b)^2 = a^2 - 2ab + b^2$|Okay, so if all this is wrong, what's the right way? Squares don't distribute over sums, but do they at least do something? Yes. Take these formulas and write them down, get tattoos of them, whatever it takes for you to remember these. They are worth memorizing because they are two of the most common operations. But they are specific to squares only. There's analogous formulas for cubes and up, but they do not look exactly the same.|
 
+[Click here for interactive practice recognizing correct and incorrect distribution.](https://djt-online-ed.github.io/practice/distrib.html)
 
-$\textcolor{red}{hello}$
+## When to cancel
 
+Another very common error is canceling, specifically, the reducing of a rational expression. The rule of thumb here is: **You can cancel factors, not terms.** Terms are parts of an expression separated by + and -. A rational expression is one giant division. Division does not undo addition or subtraction. Division only undoes multiplication. Therefore we need to write our expressions as products, or factor them, as completely as possible. The components of the product are called factors. This applies to ordinary fractions and algebra.
 
+|Example|Explanation|
+|---|---|
+|$\dfrac{21}{28}$| Goal: Simplify this fraction to lowest terms. I hope that we wouldn't think of crossing out 2's!|
+|$\dfrac{7 \cdot 3}{7 \cdot 2^2}$|We factor as thoroughly as possible, down to the prime factors.|
+|$\dfrac{3}{4}$|7 is a common factor in the numerator and denominator and therefore can be canceled. We are done.|
 
+|Example|Explanation|
+|---|---|
+|$\dfrac{x^2 - 6x + 5}{x^2 - 25}$|Goal: Simplify this rational expression to lowest terms. Initially this expression is unfactored, so resist all temptation to start crossing things out! $x^2$ is a term of each of the numerator and denominator, but not a factor.|
+|$\dfrac{(x-5)(x-1)}{(x-5)(x+5)}$|Here is the same expression after the numerator and denominator are each factored, written as products. Since division undoes multiplication, (x-5) can be cancelled from the numerator and denominator.|
+|$\dfrac{x-1}{x+5}$|We are done. Resist once again the temptation to cross out x's! (x-1) and (x+5) are factors of this and the previous expression's numerator and denominator respectively, while x and 1 and 5 are terms and cannot cancel.|
+
+## Zero-Product Property
+If it's known that the product of two numbers is zero, what can be known about the numbers? A bit of thinking should lead us to the answer: at least one of the numbers must be zero. Or: If $ab=0$, then $a=0$ or $b=0$. This is called the zero-product property because zero is the ONLY product for which this property holds.
+
+We could try other numbers to see this. For instance, if two numbers have a product of 15, is it necessarily true that one of the numbers must be 15? Well, $3 \cdot 5$ are two numbers that multiply to 15, but neither one itself is 15. So if all we know is that $ab=15$, we have no useful information about $a$ or $b$.
+
+Suppose we are trying to solve the equation $8x−x^2=15$.
+
+We immediately go astray if we write $\textcolor{red}{x(8-x) = 15}$. It's not an error, but the product of x and x-8 being 15 tells us nothing useful about x or 8-x. It _would_ be an error to conclude that $\textcolor{red}{x=15}$ or $\textcolor{red}{8-x=15}$. Neither of these answers check.
+
+Instead, to solve $8x-x^2=15$, we should recognize this as quadratic and put it into standard form:
+
+$-x^2 + 8x - 15 = 0$
+
+$x^2 - 8x + 15 = 0$ which factors into
+
+$(x-5)(x-3) = 0$ which by the zero-product property says one of these two factors must be zero.
+
+$x-5=0$ or $x-3=0$
+
+$x=5$ or $x=3$. Both of these answers check.
