@@ -1,35 +1,41 @@
 ## How to talk to yourself
 Shad Helmstetter, Ph.D., says in his book [What to say when you talk to yourself](https://www.amazon.com/What-When-Talk-Your-Self/dp/1501171992) that "The brain simply believes what you tell it most. And what you tell it about you, it will create." So why do we continually say negative things to ourselves, and set ourselves up for failure? Much of it comes from our conditioning by others, but with intentional effort we can overcome the habit of negative self-talk by replacing it with positive self-talk -- and it works. Positive self-talk reprograms your subconscious brain and turns you into the person you tell it to be.
 
-_Instead of: I'm not a math person._
-_Replace with: [I am a math person.](https://djt-online-ed.github.io/positive/mathperson.jpg)_
+**Instead of:** I'm not a math person.
 
-_Instead of: I don't know._
-_Replace with: I may not know everything, but [I can learn anything.](https://www.youtube.com/watch?v=JC82Il2cjqA)_
+**Replace with:** [I am a math person.](https://djt-online-ed.github.io/positive/mathperson.jpg)
 
-I excelled in math from an early age and I was given more challenging material as a result. But in spite of that, I still fell victim to the same trap that affected my peers: I believed that one could only be good at what they were good at "naturally". To this day, this mentality persists and it's an obstacle to me trying and learning new things. The truth is that nobody is naturally good at anything. And if we gave up everything we couldn't do naturally, we would do nothing at all.
+**Instead of:** I don't know.
 
-_Instead of: I won't be able to remember this._
-_Replace with: My brain is built for whole libraries of memory. There is plenty of room for all the math I need to remember._
+**Replace with:** I may not know everything, but [I can learn anything.](https://www.youtube.com/watch?v=JC82Il2cjqA)
 
-Don't underestimate the brain! It's immensely powerful. It can remember jingles from 40 years ago and entire sports team rosters. Once information is truly learned, it's permanent. (It's true that test anxiety can cause students to "forget" at the time, but it's not true forgetting. It's a disadvantage to the timed test which unfortunately is hard to work around.)
+I excelled in math from an early age and I was given more challenging material as a result. But in spite of that, I still fell victim to the same trap that affected my peers: _I believed that one could only be good at what they were good at "naturally"._ To this day, this mentality persists and it's an obstacle to me trying and learning new things. The truth is that nobody is naturally good at anything. And if we gave up everything we couldn't do naturally, we would do nothing at all.
+
+**Instead of:** I won't be able to remember this.
+
+**Replace with:** My brain is built for whole libraries of memory. There is plenty of room for all the math I need to remember.
+
+Don't underestimate the brain! It's immensely powerful. It can remember jingles from 40 years ago and entire sports team rosters. Once information is truly learned, it's permanent. We don't have to memorize everything. But if something is to be memorized, how do we do it? Recalling or 'retrieving' information from our brains is a muscle that has to be exercised, and it's most effective if done at just the right times. See the links section for "How to remember anything forever-ish" which explains the science behind spaced repetition. _(Recall is not the same as looking things up on your phone!)_
 
 These are just some starting phrases. Feel free to create your own. Every time you feel like saying a negative phrase, say the positive version out loud instead. It will seem corny at first, maybe even dishonest. But the key is that each of the positive statements are in the present tense. No matter what your past looked like, your present is in your control. Self-talk is not about lying to yourself. ("I have a PhD" is not good to say about yourself unless it's true.) It's also not about denying or masking your feelings. You have permission to feel however you feel about mathematics. But don't let those feelings rule or decide the actions you take.
 
 ## Learning from mistakes with ERIC
 E - EXPECT mistakes. We all make them. You don't need to get everything right the first time.
+
 R - RESPECT mistakes. Do not judge one another. I will enforce this.
+
 I - INSPECT mistakes. Look over your work and figure out where the mistake is.
+
 C - CORRECT mistakes. Fix it! You will be less likely to make the same mistake again.
 
 ## Big math lessons
 
-*If you don't know something, look it up in the book. You can always rely on definitions.
-*One aim of mathematics is a consistent system of laws. Do all rules work together?
-*Math can be an experimental science. Can we multiply rectangles? What would that look like?
-*All math can be visualized. Nothing is so abstract that we cannot create a picture of it.
-*The best mathematicians are lazy. Always look for the easiest correct method.
-*Mathematics DOES make sense. The biggest obstacle is mathematical notation which, much like the English language, is a hot mess, thrown together over many centuries. But once you get past the symbols and see the concepts, you will see unity and beauty. 
+* If you don't know something, look it up in the book. You can always rely on definitions.
+* One aim of mathematics is a consistent system of laws. Do all rules work together?
+* Math can be an experimental science. Can we multiply rectangles? What would that look like?
+* All math can be visualized. Nothing is so abstract that we cannot create a picture of it.
+* The best mathematicians are lazy. Always look for the easiest correct method.
+* Mathematics DOES make sense. The biggest obstacle is mathematical notation which, much like the English language, is a hot mess, thrown together over many centuries. But once you get past the symbols and see the concepts, you will see unity and beauty. 
 
 ## Quotes
 
@@ -91,13 +97,11 @@ I worked for some years at an after-school learning center called Kumon, which i
 
 ## Tests
 
-Even with the leaps in technology, paper-and-pencil tests remain the most reliable and efficient way to evaluate everyone's individual progress in learning the objectives. I write my own tests unless otherwise noted.
-
-Some people will finish quicker than others, but everybody gets the whole period. There's no extra credit for speed. If someone finishes in the first 10 minutes, they might have aced it or they might have given up. Don't compare yourself to others in this regard.
+Even with the leaps in technology, paper-and-pencil tests remain the most reliable and efficient way to evaluate everyone's individual progress in learning the objectives. Time pressure and deadlines are a part of life. Showing what you know can be stressful, but it doesn't have to be -- if you study. Still, test anxiety is a real phenomenon. Time pressure can limit our ability to recall, leading to "blanking". If test anxiety affects you often, accommodations such as extended time and an individual testing environment can be provided by Disability Services at no charge, if you qualify.
 
 _"How many questions will be on the test?"_
 
-A reasonable amount. Some questions are quick, others will take more work, which is why number of questions isn't the best measurement. I usually plan for 2 pages (1 front and back) per 25 minutes of class time, and if you study and pay attention, you will likely get done early. Still, test anxiety is real. If it affects you severely, consider talking to Disability Services, who can give you extended time and/or other accommodations. If you qualify, you can take tests in the Testing Center in Grace Wilkie Hall at no charge.
+A reasonable amount. Some questions are quick but others will take more work, which is why number of questions isn't the best measurement. I usually plan for 2 pages (1 front and back) per 25 minutes of class time. Some people will finish quicker than others, but everybody gets the whole period. There's no extra credit for speed. If someone finishes in the first 10 minutes, they might have aced it or they might have given up. Don't compare yourself to others in this regard.
 
 _"Is there a study guide?"_
 
