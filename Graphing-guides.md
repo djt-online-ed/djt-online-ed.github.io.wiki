@@ -42,7 +42,11 @@ Implicit curves: In any row, enter any equation in x and y and watch the firewor
 
 Riemann Sums: https://www.desmos.com/calculator/cxsfmpvf69 (Set c = 1/2 for a midpoint estimate)
 
-Integral: Define a function like `f(x) = x^2`. Then in another row, type `int` to create the integral symbol. Use the arrow keys to select the lower endpoint. Type `0` there. Use the arrow keys to select the upper endpoint. Type `x` there. Use the arrow keys to put the cursor just to the right of the integral sign, and type `f(t) dt`. Recall that the indefinite integral is not unique, but requires an arbitrary constant C. Type `+C` at the end and create a slider for C when prompted, and you can browse the family of indefinite integrals for the function.
+Integral: Define a function like `f(x) = x^2`. Then in another row, type `int` to create the integral symbol. Use the arrow keys to select the lower endpoint. Type `0` there. Use the arrow keys to select the upper endpoint. Type `x` there. Use the arrow keys to put the cursor just to the right of the integral sign, and type `f(t) dt`. Recall that the indefinite integral is not unique, but requires an arbitrary constant C. Type `+C` at the end and create a slider for C when prompted, and you can browse the family of indefinite integrals for the function. It should look like this:
+
+TODO: Picture
+
+
 
 Accumulation Function: https://www.desmos.com/calculator/jxnpouw8av
 
@@ -78,9 +82,11 @@ Polar graph trace: Follow the instructions for polar point and polar curves, exc
 
 ### Chapter 11
 
-Sequences: Ordinary sequence notation looks like a_n, but Desmos doesn't recognize this as a sequence. Type, for instance, a(n) = 1/n (All sequences are just a special kind of function.) On another row enter N = [1,2,...,40]. On another row enter (N, a(N)). You can compare this with another sequence, for instance, b(n) = 1/sqrt(n) and then (N,b(N)).
+Sequences: Ordinary sequence notation looks like $a_n$, but Desmos doesn't recognize this as a sequence. Type, for instance, `a(n) = 1/n` (All sequences are just a special kind of function.) On another row enter `N = [1,2,...,40]`. On another row enter `(N, a(N))`. You can compare this with another sequence, for instance, `b(n) = 1/sqrt(n)` and then `(N,b(N))`.
 
-Series: Follow the instructions for sequences above. Then enter c(m) = sum to create a Sigma. Enter 1 in the lower bound. Select the upper bound and type m. To the right of the Sigma, enter a(n). On a new row type (N, c(N)). Change a(n) to compare various sequences to their summations.
+Series: Follow the instructions for sequences above. Then enter `s(m) = sum` to create a Sigma. Enter `1` in the lower bound. Select the upper bound and type `m`. To the right of the Sigma, enter `a(n)`. On a new row type `(N, s(N))`. Change a(n) to compare various sequences to their summations. It should look like this:
+
+TODO: Picture
 
 ### Chapter 12
 
