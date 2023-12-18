@@ -1,6 +1,6 @@
 I love puzzles! They are the mental version of skate parks and the tricks executed there. Some strength is involved, but it's more about finesse and elegance on the part of the builder (puzzle creator) and the skater (puzzle solver).
 
-Some free puzzle treasuries I highly recommend include the youtube channel [Cracking the Cryptic](https://www.youtube.com/CrackingTheCryptic), which features new videos of Sudoku variants (and other popular puzzles) every day. The creators explain their thought process step by step. The logical deductions used to solve these puzzles are the same muscles used for many math problems.
+Some free puzzle treasuries I highly recommend include the youtube channel [Cracking the Cryptic](https://www.youtube.com/CrackingTheCryptic), which features new videos of Sudoku variants (and other popular puzzles) every day. The solvers explain their thought process step by step. The logical deductions used to solve these puzzles are the same muscles used for many math problems.
 
 More directly mathematical is the [Art of Problem Solving competitions archive](https://artofproblemsolving.com/wiki/index.php/AMC_Problems_and_Solutions). The problems are works of art. Depending on your level you may enjoy AMC 8, 10, 12, or AIME problems.
 
