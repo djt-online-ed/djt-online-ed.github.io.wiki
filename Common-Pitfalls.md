@@ -4,15 +4,11 @@ When books ask us to "simplify" an expression, they usually mean to get it in as
 
 
 | $5 \dfrac{1}{3}$ | $= \dfrac{16}{3}$ |
-|---|---|
+|:-:|:-:|
 | The mixed form $5 \frac13$ is familiar and has the advantage of easily communicating where this number is compared to other numbers on the number line, and contains all important information about the division that led to it. The problem is that in algebra, adjacency usually implies multiplication, which makes this form ambiguous. Do we mean $5+\frac13$ or $5 \cdot \frac13$?  |  What is often called "improper" form is actually "proper" in that it is preferred for algebra and all math classes afterwards. It avoids the confusion mentioned, and allows us to more easily do certain arithmetic / algebraic operations such as evaluating $\frac{16}{3} \cdot \frac{5}{8}$.   |
-
 | $\sqrt{2}$ | $\approx 1.414$ |
-|---|---|
 | $\sqrt{2}$ saves a lot of writing and is a perfectly exact representation of "the number you square to get 2". The square root of 2 is irrational so it has a decimal expansion that neither terminates nor repeats. No human can write, and no calculator can store, enough decimal places to give us the true value of $\sqrt{2}$.   |  1.414 is an approximation that gives us an idea of where this number is compared to other numbers on the number line, and is needed for practical measurements. But it is deceiving; one might be tempted to continue it 1.4141414... but its true value is closer to 1.4142135. Also, its square is 1.999396, which is very close but not equal to 2. Every approximation introduces roundoff error. |
-
 | $(x+1)^4$ | $= x^4 + 4x^3 + 6x^2 + 4x + 1$ |
-|---|---|
 |$(x+1)^4$ is simpler when considering solving $(x+1)^4=16$, or reducing $\dfrac{(x+3)(x+1)}{(x+1)^4}$. It is also the only acceptable answer if we are given $x^4+4x^3+6x^2+4x+1$ and we are explicitly asked to factor it. | $x^4+4x^3+6x^2+4x+1$ is simpler when investigating polynomial properties, such as end behavior. It is also the only acceptable answer if we are given $(x+1)^4$ and we are explicitly asked to expand it. 
 
 _"So how far should I simplify on a test?"_
@@ -31,10 +27,10 @@ Here is what you should be able to do easily without a calculator. I take off po
 One of the most common errors I see from algebra up through Calculus II is distributing. The distributive property is still true, but only for specific circumstances. In the order of operations, **Powers (and roots)** come before **Multiplying (and dividing)** which come before **Adding (and subtracting)**. An operation in this chain distributes over the operation immediately after it, but no further.
 
 |Examples|Rule|
-|---|---|
+|:-:|:-:|
 |$(a+b)n = an+bn$ <br><br> $(a-b)n = an-bn$ <br><br> $\dfrac{a+b}{n} = \dfrac{a}{n} + \dfrac{b}{n}$ <br><br> $\dfrac{a-b}{n} = \dfrac{a}{n} - \dfrac{b}{n}$|Here is the original distributive property you learned: Multiplying distributes over addition. It's worth noting here that denominators don't "split" in this way, that is, $\dfrac{a}{b+c} \neq \dfrac{a}{b} + \dfrac{a}{c}$. To see why, remember that division is just a kind of multiplication. $\dfrac{a+b}{n}$ distributes because it is equal to $(a+b)\frac{1}{n}$, while $\dfrac{a}{b+c}$ becomes $a\dfrac{1}{b+c}$ and there is nothing to distribute.|
 |$(a \cdot b)^n = a^n \cdot b^n$ <br><br> $\sqrt[n]{a \cdot b} = \sqrt[n]{a} \cdot \sqrt[n]{b}$ <br><br> $(\dfrac{a}{b})^n = \dfrac{a^n}{b^n}$ <br><br> $\sqrt[n]{\dfrac{a}{b}} = \dfrac{\sqrt[n]{a}}{\sqrt[n]{b}}$|Powers distribute over multiplication.|
-|$\textcolor{red}{(a+b)^n \neq a^n + b^n}$ <br><br> $\textcolor{red}{\sqrt[n]{a+b} \neq \sqrt[n]{a} + \sqrt[n]{b}}$ <br><br> $\textcolor{red}{(a-b)^n \neq a^n - b^n}$ <br><br> $\textcolor{red}{\sqrt[n]{a-b} \neq \sqrt[n]{a} - \sqrt[n]{b}}$|However, powers and roots do NOT distribute over sums and differences! These operations are too far removed. You can prove this to yourself by a counterexample: Is it true that $(3+5)^2=3^2+5^2$ ? Or that $\sqrt{16+9}=\sqrt{16}+\sqrt{9}$? Just one counterexample is enough to prove one of these "theorems" false and unreliable.|
+|$\textcolor{red}{(a+b)^n \neq a^n + b^n}$ <br><br> $\textcolor{red}{\sqrt[n]{a+b} \neq \sqrt[n]{a} + \sqrt[n]{b}}$ <br><br> $\textcolor{red}{(a-b)^n \neq a^n - b^n}$ <br><br> $\textcolor{red}{\sqrt[n]{a-b} \neq \sqrt[n]{a} - \sqrt[n]{b}}$|However, powers do NOT distribute over sums! You can prove this to yourself by a counterexample: Is it true that $(3+5)^2=3^2+5^2$ ? Or that $\sqrt{16+9}=\sqrt{16}+\sqrt{9}$? Just one counterexample is enough to prove one of these "theorems" false and unreliable.|
 |$\textcolor{red}{\log(a-b) \neq \log(a) - \log(b)}$ <br><br> $\textcolor{red}{\sin(\dfrac{a}{b}) \neq \dfrac{\sin(a)}{\sin(b)}}$ <br><br> $\textcolor{red}{f(a+b) \neq f(a) + f(b)}$ <br><br> $\textcolor{red}{g(ab) \neq ag(b) \neq g(a)g(b)}$|In general, functions do not distribute over any operation.|
 |$\textcolor{red}{a+(b+c) \neq (a+b) + (a+c)}$ <br><br> $\textcolor{red}{a(bc) \neq (ab)(ac)}$|Operations also do not distribute over themselves.|
 |$(a+b)^2 = a^2 + 2ab + b^2$ <br><br> $(a-b)^2 = a^2 - 2ab + b^2$|Okay, so if squares don't distribute over sums, do they at least do something? Yes. These are worth memorizing because they are two of the most common algebra operations. They are specific to squares only. There's analogous formulas for cubes and up, but they do not look exactly the same.|
@@ -46,13 +42,13 @@ One of the most common errors I see from algebra up through Calculus II is distr
 Another very common error is canceling, specifically, the reducing of a rational expression. The rule of thumb here is: **You can cancel factors, not terms.** Terms are parts of an expression separated by + and -. A rational expression is one giant division. Division does not undo addition or subtraction. Division only undoes multiplication. Therefore we need to write our expressions as products, or factor them, as completely as possible. The components of the product are called factors. This applies to ordinary fractions and algebra.
 
 |Example|Explanation|
-|---|---|
+|:-:|:-:|
 |$\dfrac{21}{28}$| Goal: Simplify this fraction to lowest terms. I hope that we wouldn't think of crossing out 2's!|
 |$\dfrac{7 \cdot 3}{7 \cdot 2^2}$|We factor as thoroughly as possible, down to the prime factors.|
 |$\dfrac{3}{4}$|7 is a common factor in the numerator and denominator and therefore can be canceled. We are done.|
 
 |Example|Explanation|
-|---|---|
+|:-:|:-:|
 |$\dfrac{x^2 - 6x + 5}{x^2 - 25}$|Goal: Simplify this rational expression to lowest terms. Initially this expression is unfactored, so resist all temptation to start crossing things out! $x^2$ is a term of each of the numerator and denominator, but not a factor.|
 |$\dfrac{(x-5)(x-1)}{(x-5)(x+5)}$|Here is the same expression after the numerator and denominator are each factored, written as products. Since division undoes multiplication, (x-5) can be cancelled from the numerator and denominator.|
 |$\dfrac{x-1}{x+5}$|We are done. Resist once again the temptation to cross out x's! (x-1) and (x+5) are factors of this and the previous expression's numerator and denominator respectively, while x and 1 and 5 are terms and cannot cancel.|
@@ -87,7 +83,7 @@ In fact, cross-multiplication only saves one step. If you're learning algebra fo
 ## Trigonometric functions
 
 |Expression|Description|Similar expression|Description|
-|---|---|---|---|
+|:-:|:-:|:-:|:-:|
 |$\cos(\dfrac{\pi}{4}) = \dfrac{\sqrt{2}}{2}$|A trig fact. Until you are fluent in trigonometry, I recommend that you include parentheses around the argument of the trig function.|$\cos(x) = \dfrac{\sqrt{2}}{2}$|A trig equation to be solved.|
 |$\cos\dfrac{\pi}{4} = \dfrac{\sqrt{2}}{2}$| When the argument of a trig function consists of just one term, it's common to leave the parentheses off. For more terms, we need parentheses to make clear what we mean. For instance, $\cos a+b$ is ambiguous. Do we mean $\cos(a+b)$ or $\cos(a)+b$? By default, the reader will assume the latter. If there are no parentheses, trig is assumed to encompass the first whole term afterward. |$\cos x = \dfrac{\sqrt{2}}{2}$| |
 |$\textcolor{red}{\cos(\dfrac{\sqrt{2}}{2}) \neq \dfrac{\pi}{4}}$| While we _could_ evaluate $\cos(\dfrac{\sqrt{2}}{2})$ (and we would assume $\dfrac{\sqrt{2}}{2}$ to be in radians), such a problem is highly unlikely to arise in practical or even theoretical math, and it certainly doesn't result in $\dfrac{\pi}{4}$.|$\textcolor{red}{\cos \dfrac{\sqrt{2}}{2} \neq x}$| Don't merely "move terms around".|
@@ -107,7 +103,7 @@ functions, such as $f$ and $g$, which take as input...
 
 variables, such as $x$, $t$, and $\theta$.
 
-Sometimes an operator is "Linear". $L$ is a linear operator if, for any constant $c$ and any real numbers $x$,$y$, we have $L(cx)=cL(x)$ and $L(x+y)=L(x)+L(y)$. In other words, linear operators distribute over or "respect" sums and differences, and constant multiples can float in and out of L. Any other properties of L are possible but not guaranteed. We cannot say in general that $L(xy)=L(x)L(y)$, for instance. This is true of limits, but not derivatives or integrals.
+In calculus we discover that all three of limits, derivatives, and integrals (and a few other operators) are all "Linear". $L$ is a linear operator if, for any constant $c$ and any real numbers $x$,$y$, we have $L(cx)=cL(x)$ and $L(x+y)=L(x)+L(y)$. In other words, linear operators distribute over or "respect" sums and differences, and constant multiples can float in and out of L. Any other properties of L are possible but not guaranteed. We cannot say in general that $L(xy)=L(x)L(y)$, for instance. This is true of limits, but not derivatives or integrals.
 
 ## Logarithms
 
@@ -122,3 +118,29 @@ However, exponentiation is NOT commutative. That is, the solution to $x^2=9$ is 
 
 But even though exponentiation is not commutative, there is still a beautiful symmetry between roots, powers, and logarithms. I learned of this structure, called the Triangle of Power, [from this video.](https://www.youtube.com/watch?v=sULa9Lc4pck) In the picture below, the spatial relationship between these three numbers closely matches the three notations used to express the relationship.
 
+| |$3$ <br> $2 \Huge \Delta \normalsize 8$| |
+|:-:|:-:|:-:|
+|Power|Log|Root|
+|$2^3=8$|$3=$ <br> $\log_2 8$|$2 = \sqrt[3]{8}$|
+
+So if we're stuck with evaluating a logarithm and would rather turn it into a question in the form of a power or root, simply build a triangle and fill in the known values. Then solve for the missing number any way you like. 
+
+## Patterns versus Proofs
+
+Seeing the above errors causes me to say often in class "Don't make up rules!" But if we never made up rules, we would never make new discoveries. We are trained to look for patterns and make predictions, and this is a good thing! But we must be careful not to mistake our predictions for proofs. **If we make a prediction, we must prove it works before we can use it as a rule.**
+
+Some proofs can even be modified to speak the universal language of pictures, forming "Proofs without words". [A few examples can be found here](https://artofproblemsolving.com/wiki/index.php/Proofs_without_words).
+
+Suppose we choose n points on a circle and draw all chords joining those points (choosing the points such that no three chords meet at the same point.) How many regions does this divide the circle into?
+
+![](https://djt-online-ed.github.io/pitfalls/pvp1.png)
+
+Based on the first few trials, we might reasonably guess that the number of regions doubles with each new point. Or, $n$ points divides the circle into $2^{n−1}$ regions. This is a conjecture, a use of inductive reasoning. It can be tested.
+
+|Even $n=5$ satisfies the pattern.|But when $n=6$...|
+|---|---|
+|![](https://djt-online-ed.github.io/pitfalls/pvp2.png)|![](https://djt-online-ed.github.io/pitfalls/pvp3.png)|
+
+...The pattern is broken and our conjecture is proven false. If we had stopped at n=5, we would have come up with a faulty formula for the number of regions! This is why we must always seek to prove our assumptions before we rely on them. A formula does exist for this problem, [and can be found here.](http://mathworld.wolfram.com/CircleDivisionbyChords.html)
+
+[There is also a great song about this and other patterns.](https://www.youtube.com/watch?v=NOCsdhzo6Jg)
