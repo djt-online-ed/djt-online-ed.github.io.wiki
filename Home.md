@@ -1,10 +1,3 @@
-The dream: Something that easily integrates all of the following
-* HTML
-* Markdown
-* LaTeX
-* Javascript
+![](https://djt-online-ed.github.io/positive.png)
 
-
-Apparently Github has equations inline??
-
-$\dfrac{1 + \sqrt{5}}{2}$
+Welcome to my faculty website. You can explore its pages in the sidebar to the right.
