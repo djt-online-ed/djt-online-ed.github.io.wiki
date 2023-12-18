@@ -32,12 +32,12 @@ One of the most common errors I see from algebra up through Calculus II is distr
 
 |Examples|Rule|
 |---|---|
-|$(a+b)n = an+bn \hspace{1cm} (a-b)n = an-bn$ <br><br> $\dfrac{a+b}{n} = \dfrac{a}{n} + \dfrac{b}{n} \hspace{1cm} \dfrac{a-b}{n} = \dfrac{a}{n} - \dfrac{b}{n}$|Here is the original distributive property you learned: Multiplying distributes over addition. It's worth noting here that denominators don't "split" in this way, that is, $\dfrac{a}{b+c} \neq \dfrac{a}{b} + \dfrac{a}{c}$. To see why, remember that division is just a kind of multiplication. $\dfrac{a+b}{n}$ distributes because it is equal to $(a+b)\frac{1}{n}$, while $\dfrac{a}{b+c}$ becomes $a\dfrac{1}{b+c}$ and there is nothing to distribute.|
-|$(a \cdot b)^n = a^n \cdot b^n \hspace{1cm} \sqrt[n]{a \cdot b} = \sqrt[n]{a} \cdot \sqrt[n]{b}$ <br><br> $(\dfrac{a}{b})^n = \dfrac{a^n}{b^n} \hspace{1cm} \sqrt[n]{\dfrac{a}{b}} = \dfrac{\sqrt[n]{a}}{\sqrt[n]{b}} $|Powers distribute over multiplication.|
-|$\textcolor{red}{(a+b)^n \neq a^n + b^n \hspace{1cm} \sqrt[n]{a+b} \neq \sqrt[n]{a} + \sqrt[n]{b}}$ <br><br> $\textcolor{red}{(a-b)^n \neq a^n - b^n \hspace{1cm} \sqrt[n]{a-b} \neq \sqrt[n]{a} - \sqrt[n]{b}}$|However, powers and roots do NOT distribute over sums and differences! These operations are too far removed. You can prove this to yourself by a counterexample: Is it true that $(3+5)^2=3^2+5^2$ ? Or that $\sqrt{16+9}=\sqrt{16}+\sqrt{9}$? Just one counterexample is enough to prove one of these "theorems" false and unreliable.|
-|$\textcolor{red}{\log(a-b) \neq \log(a) - \log(b) \hspace{1cm} \sin(\dfrac{a}{b}) \neq \dfrac{\sin(a)}{\sin(b)}}$ <br><br> $\textcolor{red}{f(a+b) \neq f(a) + f(b) \hspace{1cm} g(ab) \neq ag(b) \neq g(a)g(b)}$|In general, functions do not distribute over any operation.|
-|$\textcolor{red}{a+(b+c) \neq (a+b) + (a+c) \hspace{1cm} a(bc) \neq (ab)(ac)}$|Operations also do not distribute over themselves.|
-|$(a+b)^2 = a^2 + 2ab + b^2$ <br><br> $(a-b)^2 = a^2 - 2ab + b^2$|Okay, so if all this is wrong, what's the right way? Squares don't distribute over sums, but do they at least do something? Yes. Take these formulas and write them down, get tattoos of them, whatever it takes for you to remember these. They are worth memorizing because they are two of the most common operations. But they are specific to squares only. There's analogous formulas for cubes and up, but they do not look exactly the same.|
+|$(a+b)n = an+bn$ <br><br> $(a-b)n = an-bn$ <br><br> $\dfrac{a+b}{n} = \dfrac{a}{n} + \dfrac{b}{n}$ <br><br> $\dfrac{a-b}{n} = \dfrac{a}{n} - \dfrac{b}{n}$|Here is the original distributive property you learned: Multiplying distributes over addition. It's worth noting here that denominators don't "split" in this way, that is, $\dfrac{a}{b+c} \neq \dfrac{a}{b} + \dfrac{a}{c}$. To see why, remember that division is just a kind of multiplication. $\dfrac{a+b}{n}$ distributes because it is equal to $(a+b)\frac{1}{n}$, while $\dfrac{a}{b+c}$ becomes $a\dfrac{1}{b+c}$ and there is nothing to distribute.|
+|$(a \cdot b)^n = a^n \cdot b^n$ <br><br> $\sqrt[n]{a \cdot b} = \sqrt[n]{a} \cdot \sqrt[n]{b}$ <br><br> $(\dfrac{a}{b})^n = \dfrac{a^n}{b^n}$ <br><br> $\sqrt[n]{\dfrac{a}{b}} = \dfrac{\sqrt[n]{a}}{\sqrt[n]{b}}$|Powers distribute over multiplication.|
+|$\textcolor{red}{(a+b)^n \neq a^n + b^n}$ <br><br> $\textcolor{red}{\sqrt[n]{a+b} \neq \sqrt[n]{a} + \sqrt[n]{b}}$ <br><br> $\textcolor{red}{(a-b)^n \neq a^n - b^n}$ <br><br> $\textcolor{red}{\sqrt[n]{a-b} \neq \sqrt[n]{a} - \sqrt[n]{b}}$|However, powers and roots do NOT distribute over sums and differences! These operations are too far removed. You can prove this to yourself by a counterexample: Is it true that $(3+5)^2=3^2+5^2$ ? Or that $\sqrt{16+9}=\sqrt{16}+\sqrt{9}$? Just one counterexample is enough to prove one of these "theorems" false and unreliable.|
+|$\textcolor{red}{\log(a-b) \neq \log(a) - \log(b)}$ <br><br> $\textcolor{red}{\sin(\dfrac{a}{b}) \neq \dfrac{\sin(a)}{\sin(b)}}$ <br><br> $\textcolor{red}{f(a+b) \neq f(a) + f(b)}$ <br><br> $\textcolor{red}{g(ab) \neq ag(b) \neq g(a)g(b)}$|In general, functions do not distribute over any operation.|
+|$\textcolor{red}{a+(b+c) \neq (a+b) + (a+c)}$ <br><br> $\textcolor{red}{a(bc) \neq (ab)(ac)}$|Operations also do not distribute over themselves.|
+|$(a+b)^2 = a^2 + 2ab + b^2$ <br><br> $(a-b)^2 = a^2 - 2ab + b^2$|Okay, so if squares don't distribute over sums, do they at least do something? Yes. These are worth memorizing because they are two of the most common algebra operations. They are specific to squares only. There's analogous formulas for cubes and up, but they do not look exactly the same.|
 
 [Click here for interactive practice recognizing correct and incorrect distribution.](https://djt-online-ed.github.io/practice/distrib.html)
 
@@ -96,3 +96,29 @@ In fact, cross-multiplication only saves one step. If you're learning algebra fo
 |$\dfrac{\pi}{4} = \arccos \dfrac{\sqrt{2}}{2}$| What these functions are designed to do:<br> cos(angle) = number <br> arccos(number) = angle <br> The same applies to sin and arcsin, and tan and arctan, and so on for the rest of the trig functions. |$x = \arccos \dfrac{\sqrt{2}}{2}$ <br> $=\dfrac{\pi}{4}$|This is the solution to $\cos x = \dfrac{\sqrt{2}}{2}$ if we limit x to be acute, but in general the equation has infinitely many solutions.|
 
 [Click here to practice trig facts](https://djt-online-ed.github.io/practice/trig.html), and [click here to practice inverse trig facts.](https://djt-online-ed.github.io/practice/invtrig.html)
+
+## Calculus: Linear operators
+
+The big three operations in calculus are limits, derivatives, and integrals. The latter two are what are called 'operators' and for our purposes we will consider the first to be of this same kind. Operators are not variables, nor are they functions, but one step above functions.
+
+Operators such as $\lim$, $\dfrac{d}{dx}$, and $\int dx$, take as input...
+
+functions, such as $f$ and $g$, which take as input...
+
+variables, such as $x$, $t$, and $\theta$.
+
+Sometimes an operator is "Linear". $L$ is a linear operator if, for any constant $c$ and any real numbers $x$,$y$, we have $L(cx)=cL(x)$ and $L(x+y)=L(x)+L(y)$. In other words, linear operators distribute over or "respect" sums and differences, and constant multiples can float in and out of L. Any other properties of L are possible but not guaranteed. We cannot say in general that $L(xy)=L(x)L(y)$, for instance. This is true of limits, but not derivatives or integrals.
+
+## Logarithms
+
+Logarithms lurk at the end of every algebra course, swamped in a new notation, usually skipped by the teacher and ignored/feared by the students. But these creatures are quite tame. I highly recommend this video by Vihart called [How I feel about logarithms](https://www.youtube.com/watch?v=N-7tcTIrers), a 10-minute and artful explanation of the topic. Like anything in math, it's invented to solve a certain problem, in this case, one that arises when trying to undo powers.
+
+Addition is commutative. In other words, the solution to $x+2=9$ is the same as the solution to $2+x=9$.
+In both cases, the key is to subtract an appropriate number from both sides. Subtraction is the inverse of addition.
+
+Multiplication is also commutative. The solution to $2x=9$ is the same as the solution to $x2=9$, although it is not standard to write it as such. In both cases, the key is to divide the appropriate number on both sides. Division is the inverse of multiplication.
+
+However, exponentiation is NOT commutative. That is, the solution to $x^2=9$ is NOT the same as the solution to $2^x=9$. In the first case, we must take a square root. In the second case, we should take... an xth root? But it's not helpful in figuring out what $x$ is. This is what logarithms are designed to do. We take a "log base 2" of both sides to get $\log_2(2^x)=\log_2(9)$ and therefore $x=\log_2 9$. 
+
+But even though exponentiation is not commutative, there is still a beautiful symmetry between roots, powers, and logarithms. I learned of this structure, called the Triangle of Power, [from this video.](https://www.youtube.com/watch?v=sULa9Lc4pck) In the picture below, the spatial relationship between these three numbers closely matches the three notations used to express the relationship.
+
