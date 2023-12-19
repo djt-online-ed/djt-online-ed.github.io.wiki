@@ -18,18 +18,38 @@
 |:-:|
 |_Wave against lattice_, Desmos <br> $x \sin y=y \sin x$ <br> $\sin y=\sin x$|
 
-|![]()|
+|![](https://djt-online-ed.github.io/art/violins.jpg)|
 |:-:|
-| |
+|_Violins_, Apophysis|
 
-|![]()|
+|![](https://djt-online-ed.github.io/art/rosecube.png)|
 |:-:|
-| |
+|_Rosecube_, Matlab <br> Complex color plot of a few iterations of w=log(z^3)|
 
-|![]()|
+|![](https://djt-online-ed.github.io/art/loomall.png)|
 |:-:|
-| |
+|_Loom #1 - #14_, Geogebra <br> Traces of segment AB, as points A and B each follow a periodic parametric path <br> Download Geogebra file: [here](https://djt-online-ed.github.io/art/loom.ggb)|
 
-|![]()|
+|![](https://djt-online-ed.github.io/art/pokerchip.png)|
 |:-:|
-| |
+|_Poker chip_, Matlab <br> Complex color plot of a few iterations of $w=\dfrac{z^3+1}{z^3−1}$|
+
+|![](https://djt-online-ed.github.io/art/ice.jpg)|
+|:-:|
+|_Ice_, Apophysis|
+
+|![](https://djt-online-ed.github.io/art/castle.png)|
+|:-:|
+|_Castle_, Turtle|
+
+|![](https://djt-online-ed.github.io/art/castlemoat.png)|
+|:-:|
+|_Castle and Moat_, Turtle|
+
+|![](https://djt-online-ed.github.io/art/ternarypolar.png)|
+|:-:|
+|_Ternary Tree_, Gimp |
+
+|![](https://djt-online-ed.github.io/art/flux.jpg)|
+|:-:|
+|_Flux_, Apophysis|
