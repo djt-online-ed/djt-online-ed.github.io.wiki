@@ -83,6 +83,11 @@ C - CORRECT mistakes. Fix it! You will be less likely to make the same mistake a
 
 1.**You will never "use" this.** People don't lift weights so they'll be prepared should, one day, somebody knock them over on the street and trap them under a barbell. You lift weights so that you can knock over a defensive lineman, or carry your groceries or lift your grandchildren without being sore the next day. You do math exercises so that you can improve your ability to think logically, so that you can be a better lawyer, doctor, architect, or parent. Math is mental weight training. It is a means to an end, (for most people), not an end in itself. - 9th grade algebra teacher, Dean Sherman
 
+## Points are not the point!
+One goal of math is making good quantitative and qualitative measurements. For instance, your shopping experience is more than a number, but we often get asked "Rate your experience from 1-5 stars". In the same way, my job is to measure learning and proficiency, something that cannot be ultimately reduced to a number. But the school system does anyway and trains students to value that number, POINTS, as though points had virtue in and of themselves. They don't. Education shouldn't be about points. It should be about knowledge.
+
+When I learned to drive, I was told to focus on the horizon, not the road directly in front of me. It wasn't that my immediate surroundings were unimportant, just that a big-picture view will incorporate them and make the journey smooth and purposeful. In the same way, if you're prepared, study the objectives, and ask questions, you will gain the necessary knowledge (the main thing) and the points will follow.
+
 ## What is your mission?
 I was aimless when I was a freshman undergraduate. I was in engineering, but after a year I still had no idea what it was about or what I wanted to do with it. Then I switched to education and stayed there and obtained a Bachelor's Degree in it, because I had a strong desire to make math make sense for as many people as possible. Do you know why you are in college? What is your mission? If you have a mission, you have motivation.
 
