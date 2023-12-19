@@ -1,3 +1,8 @@
+From assorted sources, unless otherwise noted
+
+|Cosign it|
+|:-:|
+
 |![](https://djt-online-ed.github.io/nonsense/cakecutting.jpg)|
 |:-:|
 |Just don't bring up [0.999...](https://en.wikipedia.org/wiki/0.999...)|
@@ -14,6 +19,7 @@
 
 |![](https://djt-online-ed.github.io/nonsense/mathalign.png)|
 |:-:|
+|Math alignment chart, by me|
 
 |![](https://djt-online-ed.github.io/nonsense/meme.jpg)|
 |:-:|
@@ -41,4 +47,36 @@
 |:-:|
 |Relating geometry and algebra in a novel way.|
 
+|![](https://djt-online-ed.github.io/nonsense/threezero.jpg)|
+|:-:|
+
+|![](https://djt-online-ed.github.io/nonsense/twenty.jpg)|
+|:-:|
+
+|![](https://djt-online-ed.github.io/nonsense/samoyed.jpg)|
+|:-:|
+
+|![](https://djt-online-ed.github.io/nonsense/slaps.jpg)|
+|:-:|
+
+|![](https://djt-online-ed.github.io/nonsense/barber.png)|
+|:-:|
+
+|![](https://djt-online-ed.github.io/nonsense/1star.jpg)|
+|:-:|
+|Hilbert's Hotel never recovered.|
+
+|![](https://djt-online-ed.github.io/nonsense/cancel.jpg)|
+|:-:|
+
+## Why to hire a mathematician
+
+|![](https://djt-online-ed.github.io/nonsense/crimegraph.jpg)|
+|:-:|
+|They figured out how to time travel for this survey!|
+
+|![](https://djt-online-ed.github.io/nonsense/deal2.jpg)|
+|:-:|
+
+## [Look at this graaaaaaph](https://djt-online-ed.github.io/nonsense/lookatthisgraph.mp4)
 
