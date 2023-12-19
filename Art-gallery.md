@@ -1,3 +1,5 @@
+All work on this page is my own, created with the mentioned software. Full resolution versions are available at the image source links.
+
 |![](https://djt-online-ed.github.io/art/ballroom.png)|
 |:-:|
 |_Ballroom_, Apophysis|
@@ -53,3 +55,19 @@
 |![](https://djt-online-ed.github.io/art/flux.jpg)|
 |:-:|
 |_Flux_, Apophysis|
+
+|![](https://djt-online-ed.github.io/art/rhapsody.jpg)|
+|:-:|
+|_Rhapsody_, Apophysis|
+
+|![](https://djt-online-ed.github.io/art/checkers.png)|
+|:-:|
+|_Checkers I and II_, Matlab <br> Black and white plots of $w = \dfrac{z-1}{z+1}$ and $w = z^i$ respectively|
+
+|![](https://djt-online-ed.github.io/art/caution.png)|
+|:-:|
+|_Caution_, Matlab|
+
+|![](https://djt-online-ed.github.io/art/mouse.png)|
+|:-:|
+|_Mouse_, Matlab <br> A few iterations of $w = z^{w^z}$|
