@@ -17,7 +17,7 @@ Suppose we are near the end of an algebra course, and this is the problem statem
 |Example|Description|
 |---|---|
 |![](https://djt-online-ed.github.io/written/goodphoto.jpg)|**Correct:** You can either write or type your assignments. The above solutions are examples of correct equation formatting. You can use LaTeX or the equation editor of your word processor, or [online editors such as this one.](https://editor.codecogs.com/) If you remain in the sciences you will be well-served to learn the [LaTeX Markup Language](https://mathvault.ca/latex-guide/). If you write your solution, I recommend that you write in pencil to fix small mistakes now and in future attempts. You can scan or photograph it.| 
-|Picture|**Incorrect:** Illegible, disorganized. We are in college, so write professionally.|
+|![](https://djt-online-ed.github.io/written/badwrite.png)|**Incorrect:** Messy, disorganized. We are in college, so write professionally.|
 |![](https://djt-online-ed.github.io/written/badphoto.jpg)|**Incorrect:** Blurry, too dark/light, too low resolution, or otherwise unreadable.|
 |![](https://djt-online-ed.github.io/written/badformat.png)|**Incorrect:** Not a recognized file type. Needs to be an image or document file stored locally on your device and uploaded directly to Blackboard. (Do not send me links to Google Drive, Imgur, Discord or other sites. Blackboard can host the images fine.) Working formats include: pdf, png, jpg, doc, docx. Always preview your uploaded assignment to confirm it shows up.|
 |![](https://djt-online-ed.github.io/written/badtype.png)|**Incorrect:** Typed but not equation-formatted. PLEASE do not do this! It's a migraine to interpret, and it's prone to ambiguity that can change the entire meaning of your equations.|
