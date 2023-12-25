@@ -1,5 +1,9 @@
 All work on this page is my own, created with the mentioned software. Full resolution versions are available at the image source links.
 
+|![](https://djt-online-ed.github.io/art/univcarpet.png)|
+|:-:|
+|_Universal Decimal Carpet_, Excel <br> You may download and modify the [Excel spreadsheet](https://djt-online-ed.github.io/art/carpetgen.xlsx) used to make this|
+
 |![](https://djt-online-ed.github.io/art/ballroom.png)|
 |:-:|
 |_Ballroom_, Apophysis|
