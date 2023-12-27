@@ -12,6 +12,7 @@
 
 1.1 Determine whether a function is even, odd, or neither.
 * Describe what properties even or odd functions have, visually and algebraically.
+* (PROOF) Identify the givens and the conclusion, and build a bridge between them.
 
 1.2 Classify functions by their definitions and the shape of their graphs.
 * Given a parent function, sketch a graph of it.
@@ -38,10 +39,17 @@
 * Give an example of a limit that evaluates to infinity or negative infinity.
 
 1.6 Calculate limits using limit laws.
+* Evaluate a limit one step at a time, citing the limit law(s) used in each step.
+* Identify the kinds of functions and function arithmetic that are covered by the Direct Substitution Property.
 
 1.7 Prove a limit or a limit law. (Definition will be provided)
+* Describe the role of epsilon and delta in the precise definition.
+* (PROOF) Identify the givens and the conclusion, and build a bridge between them.
 
 1.8 Determine where (on what points or intervals) a function is continuous.
+* Describe what it means for a function to be continuous at a point, in terms of calculus.
+* Give an example of a function that is defined everywhere but has a discontinuity.
+* Describe what kinds of functions are "continuous on their domain".
 
 ### Chapter 2A
 
