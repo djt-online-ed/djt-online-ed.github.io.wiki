@@ -12,7 +12,7 @@
 
 1.1 Determine whether a function is even, odd, or neither.
 * Describe what properties even or odd functions have, visually and algebraically.
-* (PROOF) Identify the givens and the conclusion, and build a bridge between them.
+* Given a function, test it for symmetry using the algebraic definitions of even and odd.
 
 1.2 Classify functions by their definitions and the shape of their graphs.
 * Given a parent function, sketch a graph of it.
@@ -54,40 +54,69 @@
 ### Chapter 2A
 
 2.1,2 Find derivatives using the derivative definition.
+* Explain what the derivative definition does, and what each part represents.
+* Evaluate and simplify functions and limits.
 
 2.2 Determine where (on what points or intervals) a function is differentiable.
+* Describe what it means for a function to be differentiable at a point, in terms of calculus.
+* Give an example of a function that is continuous everywhere but has points of nondifferentiability.
 
 2.3,4,5 Find derivatives of functions. (MEMORIZE the basic rules.)
+* Prove a basic derivative rule using the derivative definition.
+* Write out step by step the process of deriving elementary functions, citing each basic derivative rule used.
+* Correctly use Leibniz and/or "Newton" notation when writing derivatives.
 
 ### Chapter 2B
 
 2.6 Find dy/dx for an equation using implicit differentiation.
+* Find derivatives (with respect to x) of functions of both x and y.
+* Solve equations for a particular value (dy/dx in this case.)
 
 2.8 Solve related-rates problems.
+* Distinguish between static values and rates of change in a problem.
+* Identify static equations and derive them with respect to time to obtain related-rates equations.
 
 2.9 Find the linearization of a function at a point.
+* Evaluate the derivative of a function at a point.
+* Use the point-slope formula to give an equation of a line.
 
 2.9 Use a linearization to estimate the value of a function near a point.
+* Find the nearest, easiest point to build a linearization on.
+* Express a linearization estimate problem in terms of differentials.
 
 ### Chapter 3A
 
 3.1 Find the local and absolute minimum/maximum of a function on an interval.
+* Describe the steps of the closed-interval method.
+* Define critical points and find all the critical points of a function on an interval.
 
 3.2 Find numbers that satisfy Rolle’s/Mean Value Theorem. (The theorems will be provided.)
+* Verify that a function and interval satisfy the hypotheses of Rolle's/MVT.
+* Solve an equation to locate the point(s) that satisfy the conclusions of Rolle's/MVT.
 
 3.3 Based on f'(x) and f''(x), determine properties (concavity, inc/dec) of f(x).
+* Define when a function is increasing, decreasing, concave up, and concave down on an interval, in terms of calculus.
+* For a given function, chart all intervals of increase/decrease and concavity.
 
 ### Chapter 3B
 
 3.4 Find limits at infinity and horizontal asymptotes of graphs.
+* "Constantize" the denominator of a function.
+* Use a new limit law to evaluate limits at infinity or negative infinity.
 
 3.5,6 Sketch curves using information obtained from algebra and calculus.
+* Draw a graph, positioning and scaling axes to include and label all points of interest.
 
 3.7 Solve optimization problems.
+* Identify what value to optimize and write it as a function of variable(s).
+* Identify constraints and use them to reduce the function to that of one variable.
+* Identify reasonable bounds for the variable.
+* Use calculus to gather information and draw conclusions about optimal values.
 
 ### Chapter 4A
 
 3.9 Find antiderivatives of functions. (General and specific) (MEMORIZE the basic rules.)
+* Explain why the antiderivative of a function is not unique.
 
 AppxE: Express sums of sequences in sigma notation.
 
