@@ -1,3 +1,5 @@
+![](https://djt-online-ed.github.io/pitfalls.png)
+
 ## When to simplify
 
 When books ask us to "simplify" an expression, they usually mean to get it in as small a form as possible, one that requires little writing but still conveys the same value. For the most part this is correct. However, "simple" can be somewhat relative. Take for instance the following equivalent expressions. Which form is "simpler"? It will depend on the problem or purpose.
