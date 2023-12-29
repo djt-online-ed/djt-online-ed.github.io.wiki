@@ -124,6 +124,8 @@ _"How should I prepare?"_
 
 ## Links
 
+[Cornell Textbook-Reading strategies](https://lsc.cornell.edu/how-to-study/reading-strategies/textbook-reading-systems/) and [The Cornell Note-Taking System](https://lsc.cornell.edu/how-to-study/taking-notes/cornell-note-taking-system/) - You should take notes in whatever way works for you, but does it work? Consider this note taking strategy.
+
 [How to remember anything forever-ish](https://ncase.me/remember/) by Nicky Case - This method is suited for fact memorization rather than problem solving, but simple facts show up in math just as in any other discipline.
 
 [How to study math](http://tutorial.math.lamar.edu/Extras/StudyMath/HowToStudyMath.aspx) - Everyone should read this! Whether you do well or poor, whether you tend to study for 12 hours a night or 0, everyone can benefit from reading about these.
