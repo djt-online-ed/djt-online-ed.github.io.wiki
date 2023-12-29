@@ -50,9 +50,6 @@ From assorted sources, unless otherwise noted
 |![](https://djt-online-ed.github.io/nonsense/twenty.jpg)|
 |:-:|
 
-|![](https://djt-online-ed.github.io/nonsense/samoyed.jpg)|
-|:-:|
-
 |![](https://djt-online-ed.github.io/nonsense/slaps.jpg)|
 |:-:|
 
