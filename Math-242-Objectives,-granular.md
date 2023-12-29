@@ -44,7 +44,7 @@
 
 1.7 Prove a limit or a limit law. (Definition will be provided)
 * Describe the role of epsilon and delta in the precise definition.
-* (PROOF) Identify the givens and the conclusion, and build a bridge between them.
+* For a given function and limit, show that the hypotheses of the precise definition lead to the conclusion.
 
 1.8 Determine where (on what points or intervals) a function is continuous.
 * Describe what it means for a function to be continuous at a point, in terms of calculus.
@@ -117,32 +117,49 @@
 
 3.9 Find antiderivatives of functions. (General and specific) (MEMORIZE the basic rules.)
 * Explain why the antiderivative of a function is not unique.
+* Prove a basic antiderivative rule using the antiderivative definition.
+* Write out step by step the process of antideriving elementary functions, citing each basic antiderivative rule used.
 
 AppxE: Express sums of sequences in sigma notation.
+* Calculate a given term of a closed-form sequence.
+* Explain each part of a sigma-notation sum.
+* Expand a sigma-notation sum.
 
 AppxE: Calculate sums of sequences.
+* Express verbally or in sigma notation some fundamental summation properties.
+* Add any number of consecutive terms of an arithmetic sequence.
 
 4.1,2: Use a left or right-hand estimate to approximate the area under a curve.
+* Explain how a Riemann sum easily estimates (and can eventually exactly obtain) the area under a curve.
+* Explain how signed area differs from area.
 
 4.1,2 Evaluate definite integrals using integral properties.
+* Express verbally or in integral notation some fundamental integral properties.
 
 ### Chapter 4B
 
-4.3,4 Evaluate indefinite integrals. (Results in functions)
-
-4.3,4 Evaluate definite integrals. (Results in numbers)
+4.3,4 Evaluate indefinite and definite integrals.
+* State the fundamental theorem of calculus.
 
 4.5 Use the substitution rule to evaluate integrals.
+* Give some examples of derivative non-rules, showing why substitution or other methods are necessary.
 
 ### Chapter 6
 
 6.1 Find the derivative of an inverse of a function. (Formula will be provided)
+* Define inverse functions verbally and algebraically.
+* Find the inverse of a given function if it exists, restricting domain if needed.
 
 6.2 Find derivatives and integrals involving exponential functions. (MEMORIZE the basic rules.)
+* Define exponential growth and decay functions.
 
 6.3 Evaluate logarithms.
+* Define logarithmic functions.
+* Solve exponential and logarithmic equations.
 
 6.3 Expand and collect logarithmic expressions. (Know the logarithm laws!)
+* Express verbally or algebraically the logarithm laws.
+* Give examples of logarithm non-laws.
 
 6.4 Find derivatives and integrals involving logarithmic functions. (MEMORIZE the basic rules.)
 
@@ -151,13 +168,17 @@ AppxE: Calculate sums of sequences.
 ### Chapter 5
 
 5.1,2,3 Sketch curves and locate their intersection points.
+* Quickly sketch simple curves using transformations (1.3).
 
 5.1 Compute the area between two curves.
+* Identify regions bounded by a set of curves.
 
 5.2 Calculate the volume of solids using the disk/washer method.
-
 5.3 Calculate the volume of solids using the shell method.
+* Integrate general solids using the "sliced bread" equation.
+* Shift or reflect an entire problem.
 
 5.4: Calculate the work done by a variable force over a distance.
+* Identify units of distance, velocity, acceleration, mass, force, and work in metric and Imperial systems.
 
 5.5: Calculate the average value over an interval.
