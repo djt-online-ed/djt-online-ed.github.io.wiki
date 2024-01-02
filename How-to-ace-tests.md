@@ -22,3 +22,15 @@ _"How should I prepare?"_
 * Budget all of your time. As I say at the start of the semester, the credit hour is not just a number. It indicates how much work you can expect to need to do in order to succeed. A fuller explanation of the credit hour is in the syllabus. Before the semester begins, look at your schedule. If you work full time, take a full time course load, and have family obligations, can you handle it all? Or will one or more of those areas start to suffer?
 
 * Don't cram. Cramming does not work, especially not in the math discipline! My math classes are not merely about memorizing facts, they are about learning and practicing processes and sharpening problem-solving skills. The problem for most students is not a lack of time, but a lack of efficiency. Studying for 12 hours solid is an extremely inefficient use of time. You will learn more in less time by studying 1 hour a day each day.
+
+## Links to some studying resources
+
+[Cornell Textbook-Reading strategies](https://lsc.cornell.edu/how-to-study/reading-strategies/textbook-reading-systems/) and [The Cornell Note-Taking System](https://lsc.cornell.edu/how-to-study/taking-notes/cornell-note-taking-system/) - You should take notes in whatever way works for you, but does it work? Consider this note taking strategy.
+
+[How to remember anything forever-ish](https://ncase.me/remember/) by Nicky Case - This method is suited for fact memorization rather than problem solving, but simple facts show up in math just as in any other discipline.
+
+[How to study math](http://tutorial.math.lamar.edu/Extras/StudyMath/HowToStudyMath.aspx) - Everyone should read this! Whether you do well or poor, whether you tend to study for 12 hours a night or 0, everyone can benefit from reading about these.
+
+[Khan Academy](https://www.khanacademy.org/) - Here you can read and watch lessons, and practice many kinds of problems in just about every mathematical area.
+
+[How to figure your grade](http://members.logical.net/~marshall/uab/howtocalculategrade.html) - There are many resources like this online, here is just one of them.
