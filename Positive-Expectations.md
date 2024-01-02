@@ -99,15 +99,3 @@ If something is getting in the way of doing your assigned work, let me know as s
 Think about a skill you've practiced enough times that you know it front and back and could teach it to others. By this point, you could say this about writing out the addition of 3-digit numbers or longer. This is an example of a skill you have mastered. You don't do it every day, but when you do, you don't have to review it. It's as automatic as breathing.
 
 I worked for some years at an after-school learning center called Kumon, which instilled in students a mastery of topics up through algebra through self-correcting and spaced repetition of problems. One of my professors here at WSU would assign problems but only give passing grades to correct solutions, but also gave ample feedback and allowed as many corrections as necessary. It was more work, but I learned more in that course than in any other, and that's why I adopted this homework procedure in my courses.
-
-## Links
-
-[Cornell Textbook-Reading strategies](https://lsc.cornell.edu/how-to-study/reading-strategies/textbook-reading-systems/) and [The Cornell Note-Taking System](https://lsc.cornell.edu/how-to-study/taking-notes/cornell-note-taking-system/) - You should take notes in whatever way works for you, but does it work? Consider this note taking strategy.
-
-[How to remember anything forever-ish](https://ncase.me/remember/) by Nicky Case - This method is suited for fact memorization rather than problem solving, but simple facts show up in math just as in any other discipline.
-
-[How to study math](http://tutorial.math.lamar.edu/Extras/StudyMath/HowToStudyMath.aspx) - Everyone should read this! Whether you do well or poor, whether you tend to study for 12 hours a night or 0, everyone can benefit from reading about these.
-
-[Khan Academy](https://www.khanacademy.org/) - Here you can read and watch lessons, and practice many kinds of problems in just about every mathematical area.
-
-[How to figure your grade](http://members.logical.net/~marshall/uab/howtocalculategrade.html) - There are many resources like this online, here is just one of them.
