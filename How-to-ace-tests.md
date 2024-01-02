@@ -11,10 +11,6 @@ Let's suppose we had as an objective "Add fractions (without a calculator)", and
 
 I do try to provide a list of review problems from the book before every test. These are aligned with the objectives, and the test is aligned with the objectives. Though the two sets of problems may have little surface overlap, they both require the same concepts. 
 
-Further, below is a sample test from Math 123 Trigonometry so that you can know what kinds of problems to expect.
-
-[WIP]
-
 _"How should I prepare?"_
 
 * Study the objectives. I write all notes, homework, reviews, and tests based on the objectives list in the syllabus. In general, do good study habits. Take breaks, eat snacks, get enough sleep. See the links section below for a site on the specifics of math study habits.
