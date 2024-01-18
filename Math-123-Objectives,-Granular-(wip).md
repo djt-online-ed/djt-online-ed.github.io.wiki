@@ -1,12 +1,15 @@
 ## Chapter 1A
 
 1.1 Convert between radian and degree measure.
+* Define radian measure.
 
 1.1 Find angles coterminal, complementary, and supplementary to a given angle.
+* Find several angles that are all coterminal to each other.
 
 1.1 Find the length of a circular arc, or area of a circular sector.
 
 1.1 Find the linear and angular speed of a rotating object.
+* Use dimensional analysis/unit conversion on distances and speeds.
 
 P.5 Evaluate functions.
 
