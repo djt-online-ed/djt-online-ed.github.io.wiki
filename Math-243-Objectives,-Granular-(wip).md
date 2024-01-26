@@ -5,6 +5,7 @@
 
 12.1: Write the equation of a sphere with a given center and radius.
 * Write the general equation of a sphere with center (h,k,l) and radius r.
+* Determine the radius or center given clues.
 
 12.2: Add, subtract, and find scalar multiples of vectors.
 * Define a vector and list some units it can be used to represent.
@@ -13,8 +14,11 @@
 
 12.2: Find the unit vector in the direction of a given vector.
 * Define a unit vector and the standard unit vectors.
+* Create a vector of any magnitude in the direction of a given vector.
 
 12.3: Find the dot product of two vectors.
+* State two properties involving the dot product.
+* Determine whether two vectors are orthogonal.
 
 12.3: Find the angle between two vectors. (Formula will be provided)
 
