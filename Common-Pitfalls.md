@@ -36,7 +36,11 @@ One of the most common errors I see from algebra up through Calculus II is distr
 |$\textcolor{red}{(a+b)^n \neq a^n + b^n}$ <br><br> $\textcolor{red}{\sqrt[n]{a+b} \neq \sqrt[n]{a} + \sqrt[n]{b}}$ <br><br> $\textcolor{red}{(a-b)^n \neq a^n - b^n}$ <br><br> $\textcolor{red}{\sqrt[n]{a-b} \neq \sqrt[n]{a} - \sqrt[n]{b}}$|However, powers do NOT distribute over sums! You can prove this to yourself by a counterexample: Is it true that $(3+5)^2=3^2+5^2$ ? Or that $\sqrt{16+9}=\sqrt{16}+\sqrt{9}$? Just one counterexample is enough to prove one of these "theorems" false and unreliable.|
 |$\textcolor{red}{\log(a-b) \neq \log(a) - \log(b)}$ <br><br> $\textcolor{red}{\sin(\dfrac{a}{b}) \neq \dfrac{\sin(a)}{\sin(b)}}$ <br><br> $\textcolor{red}{f(a+b) \neq f(a) + f(b)}$ <br><br> $\textcolor{red}{g(ab) \neq ag(b) \neq g(a)g(b)}$|In general, functions do not distribute over any operation.|
 |$\textcolor{red}{a+(b+c) \neq (a+b) + (a+c)}$ <br><br> $\textcolor{red}{a(bc) \neq (ab)(ac)}$|Operations also do not distribute over themselves.|
-|$(a+b)^2 = a^2 + 2ab + b^2$ <br><br> $(a-b)^2 = a^2 - 2ab + b^2$|Okay, so if squares don't distribute over sums, do they at least do something? Yes. These are worth memorizing because they are two of the most common algebra operations. They are specific to squares only. There's analogous formulas for cubes and up, but they do not look exactly the same.|
+|$(a+b)^2 = a^2 + 2ab + b^2$ <br><br> $(a-b)^2 = a^2 - 2ab + b^2$|Okay, so if squares don't distribute over sums, do they at least do something? Yes. These are worth memorizing because they are two of the most common algebra operations. They are specific to squares only.|
+|$a^2 + b^2$ does not factor <br><br> $a^2 - b^2 = (a+b)(a-b)$|Squares generally do not "undistribute" over sums either, but they can sometimes factor.|
+|$(a+b)^3 = a^3 + 3a^2b + 3ab^2 + b^3$ <br><br> $(a-b)^3 = a^3 - 3a^2b + 3ab^2 - b^3$|Here are the expansions of cubes of binomials.|
+| $a^3 + b^3 = (a+b)(a^2 - ab + b^2)$ <br><br> $a^3 - b^3 = (a-b)(a^2 + ab + b^2)$|Sums and differences of cubes can each be factored.|
+
 
 [Click here for interactive practice recognizing correct and incorrect distribution.](https://djt-online-ed.github.io/practice/distrib.html)
 
