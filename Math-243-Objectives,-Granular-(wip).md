@@ -43,12 +43,12 @@
 ### Chapter 6 & 7
 
 6.6: Find derivatives and integrals of functions involving inverse trigonometric functions.
-
 6.6: MEMORIZE: Derivative of arctan(x). (Others from this section will be provided.)
+* Simplify compositions of trig and inverse trig functions to algebraic functions.
 
 6.7: Find derivatives and integrals of functions involving hyperbolic and inverse hyperbolic functions.
-
 6.7: MEMORIZE: Definitions and derivatives of sinh(x) and cosh(x). (Others from this section will be provided.)
+* Simplify hyperbolic trig functions to algebraic functions or vice versa.
 
 6.8: Calculate limits of indeterminate forms using L'Hopital's rule.
 * Determine whether a limit is an indeterminate form.
