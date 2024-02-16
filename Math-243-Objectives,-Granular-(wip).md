@@ -5,7 +5,7 @@
 
 12.1: Write the equation of a sphere with a given center and radius.
 * Write the general equation of a sphere with center (h,k,l) and radius r.
-* Determine the radius or center given clues.
+* Determine the radius or center of a sphere given clues.
 
 12.2: Add, subtract, and find scalar multiples of vectors.
 * Define a vector and list some units it can be used to represent.
@@ -39,26 +39,31 @@
 * Write the general equation of a plane through point $(x_0, y_0, z_0)$ and normal vector $\langle a,b,c \rangle$ .
 
 12.5: Find the distance between any two of: a point, a line, a plane, in 3-space.
+* Outline a strategy for finding a distance using the clues provided.
 
 ### Chapter 6 & 7
 
 6.6: Find derivatives and integrals of functions involving inverse trigonometric functions.
-6.6: MEMORIZE: Derivative of arctan(x). (Others from this section will be provided.)
 * Simplify compositions of trig and inverse trig functions to algebraic functions.
 
+6.6: MEMORIZE: Derivative of arctan(x). (Others from this section will be provided.)
+
 6.7: Find derivatives and integrals of functions involving hyperbolic and inverse hyperbolic functions.
-6.7: MEMORIZE: Definitions and derivatives of sinh(x) and cosh(x). (Others from this section will be provided.)
 * Simplify hyperbolic trig functions to algebraic functions or vice versa.
+
+6.7: MEMORIZE: Definitions and derivatives of sinh(x) and cosh(x). (Others from this section will be provided.)
 
 6.8: Calculate limits of indeterminate forms using L'Hopital's rule.
 * Determine whether a limit is an indeterminate form.
 
-7.1: Integrate functions by parts when appropriate.
+7.1: Integrate functions by parts.
+* Recreate the method by taking apart the product rule.
 
 7.2: Integrate trigonometric integrals.
 * Recall the fundamental trigonometric identities.
 
 7.3: Integrate functions using trigonometric substitution when appropriate.
+* Recall the fundamental trigonometric identities.
 
 7.4: Integrate rational functions by the method of partial fractions when appropriate.
 * Solve 2x2, 3x3, and 4x4 systems of equations.
@@ -66,8 +71,10 @@
 7.6: Integrate functions using tables. (Tables will be provided.)
 
 7.7: Approximate the value of an integral using Simpson's rule.
+* Compare the Trapezoid, Midpoint, and Simpson's rules.
 
 7.8: Evaluate improper integrals.
+* Determine whether an improper integral is convergent or divergent using the Comparison theorem.
 
 ### Chapter 8 & 10 (All formulas from chapter 8, 10.2, and 10.4 provided)
 
