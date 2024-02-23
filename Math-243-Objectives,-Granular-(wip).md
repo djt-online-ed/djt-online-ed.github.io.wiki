@@ -64,7 +64,7 @@
 
 7.3: Integrate functions using trigonometric substitution.
 * Recall the fundamental trigonometric identities.
-* Simplify compositions of trig/inverse trig.
+* Simplify compositions of trig and inverse trig functions to algebraic functions.
 
 7.4: Integrate rational functions by the method of partial fractions.
 * Solve 2x2, 3x3, and 4x4 systems of equations.
