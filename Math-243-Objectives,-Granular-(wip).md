@@ -62,10 +62,11 @@
 7.2: Integrate trigonometric integrals.
 * Recall the fundamental trigonometric identities.
 
-7.3: Integrate functions using trigonometric substitution when appropriate.
+7.3: Integrate functions using trigonometric substitution.
 * Recall the fundamental trigonometric identities.
+* Simplify compositions of trig/inverse trig.
 
-7.4: Integrate rational functions by the method of partial fractions when appropriate.
+7.4: Integrate rational functions by the method of partial fractions.
 * Solve 2x2, 3x3, and 4x4 systems of equations.
 
 7.6: Integrate functions using tables. (Tables will be provided.)
