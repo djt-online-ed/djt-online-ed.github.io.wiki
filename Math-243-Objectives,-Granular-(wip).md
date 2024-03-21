@@ -84,8 +84,12 @@
 8.2: Calculate the surface area of a surface of revolution.
 
 8.3: Find the centroid of a region.
+* Find centroids of point-mass systems in 1 and 2 dimensions.
 
 8.5: Given a probabilitity density function, calculate probabilities and the mean.
+* Describe the difference between a discrete probability distribution and a continuous one.
+
+10.1: Sketch the graph of a set of parametric equations.
 
 10.1: Eliminate the parameter of a set of parametric equations.
 
