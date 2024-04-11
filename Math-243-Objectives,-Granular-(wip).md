@@ -1,4 +1,4 @@
-### Chapter 12
+### Chapter 12A
 12.1: Find the distance between two points in 3-space.
 * Sketch the first octant of 3-space according to the right-hand rule.
 * Plot points and line segments in 3-space.
@@ -27,6 +27,8 @@
 12.4: Find the cross product of two vectors.
 * Explain what the cross product represents.
 
+### Chapter 12B
+
 12.5: Write the equation of a line in 3-space using parametric/vector/symmetric equations.
 * Write an example of a general (nonlinear) vector equation in 3-space.
 
@@ -41,7 +43,7 @@
 12.5: Find the distance between any two of: a point, a line, a plane, in 3-space.
 * Outline a strategy for finding a distance using the clues provided.
 
-### Chapter 6 & 7
+### Chapter 6
 
 6.6: Find derivatives and integrals of functions involving inverse trigonometric functions.
 * Simplify compositions of trig and inverse trig functions to algebraic functions.
@@ -55,6 +57,8 @@
 
 6.8: Calculate limits of indeterminate forms using L'Hopital's rule.
 * Determine whether a limit is an indeterminate form.
+
+### Chapter 7
 
 7.1: Integrate functions by parts.
 * Recreate the method by taking apart the product rule.
@@ -77,7 +81,7 @@
 7.8: Evaluate improper integrals.
 * Determine whether an improper integral is convergent or divergent using the Comparison theorem.
 
-### Chapter 8 & 10 (All formulas from chapter 8, 10.2, and 10.4 provided)
+### Chapter 8 (All formulas provided)
 
 8.1: Calculate the arc length of a function over an interval.
 
@@ -88,10 +92,14 @@
 
 8.5: Given a probabilitity density function, calculate probabilities and the mean.
 * Describe the difference between a discrete probability distribution and a continuous one.
+* Find the median of a PDF.
+
+### Chapter 10 (All formulas from 10.2 and 10.4 provided)
 
 10.1: Sketch the graph of a set of parametric equations.
 
 10.1: Eliminate the parameter of a set of parametric equations.
+* Restrict domains so that the cartesian and parametric versions of a curve match, if possible.
 
 10.2: Find the derivatives of parametric curves.
 
@@ -99,33 +107,37 @@
 
 10.2: Find arc lengths of parametric curves.
 
+10.3: Sketch a graph of a polar equation.
+* Plot points in the polar plane.
+
 10.3: MEMORIZE: Convert between polar and cartesian equations.
-* Sketch a polar grid and plot polar points.
-* Sketch a polar graph.
+* Restrict domains so that the cartesian and polar versions of a curve match, if possible.
 
 10.4: Find the slope of a line tangent to a polar graph.
+* Use the cartesian-to-polar equations to recreate the polar dy/dx formula.
 
 10.4: Find the arc length of a polar curve.
 
 10.4: Find the area of a polar region.
 * Find intersection points of polar graphs.
 
-### Chapter 11 (Provided: A list of convergence tests, but not their details; definitions of common Maclaurin series)
+### Chapter 11A (Provided: A list of convergence tests, but not their details)
 
 11.1: Find the limit of a sequence if it converges.
-* Define a general sequence.
 * Given a closed form, list the first few terms of a sequence.
 * Given the first few terms of a sequence, find a closed form.
 
 11.2: Find the limit of the partial sums of a series if it converges.
 
-11.2: MEMORIZE: Geometric series definition.
+11.2: MEMORIZE: Geometric series definition and sum.
 
 11.3: Use the integral test to determine whether a series converges or diverges.
 
 11.4: Use the comparison test to determine whether a series converges or diverges.
 
 11.4: Use the limit comparison test to determine whether a series converges or diverges.
+
+### Chapter 11B (Provided: A list of convergence tests, but not their details; definitions of common Maclaurin series)
 
 11.5: Determine whether an alternating series converges or diverges.
 
