@@ -1,5 +1,8 @@
 From assorted sources, unless otherwise noted
 
+|![](https://djt-online-ed.github.io/nonsense/parking.jpeg)|
+|:-:|
+
 |![](https://djt-online-ed.github.io/nonsense/cakecutting.jpg)|
 |:-:|
 |Just don't bring up [0.999...](https://en.wikipedia.org/wiki/0.999...)|
