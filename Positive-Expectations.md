@@ -63,25 +63,20 @@ C - CORRECT mistakes. Fix it! You will be less likely to make the same mistake a
 * Check your answer mathematically and logically. Does it make sense? If you find that a piece of balsa wood weighs 45 tons, you might need to check for mistakes. 
 
 ## When will we use this?
-10.I'm glad you asked. Let's do some word problems!
 
-9.To avoid falling for misleading [marketing](https://djt-online-ed.github.io/positive/pricefail.jpg), [graphs, and news.](https://djt-online-ed.github.io/positive/graphfail.jpg)
+**Self-defense.** Double checking the math will help you avoid misleading [marketing](https://djt-online-ed.github.io/positive/pricefail.jpg), [graphs, news,](https://djt-online-ed.github.io/positive/graphfail.jpg), and worst of all, [statistics](https://www.tylervigen.com/spurious-correlations).
 
-8.To decrease your dependence on technology. The calculator is only as smart as the user. Some areas of math will always require a human brain (such as proofs).
+**Decrease dependence on technology.** Numbers rule the digital world. Understanding math is crucial to understanding computers and how they affect our lives. Once you understand the inner workings, you will know exactly what computers can and cannot do. There is nothing magic or mysterious about them.
 
-7.Scholarships and generously-paying career fields.
+**To open doors.** Students all over the world learn math, and that education enables them to travel to many places. Scholarships and generously-paying career fields make a math education valuable.
 
-6.For the test, the chapter, the course, and all your future math courses. Learn to add fractions now, save yourself stress later on.
+**What's your major?** What job are you going for? Ask professionals in your field where they use the math you're learning now. I have only worked as a teacher, so I am not a firsthand expert in how math is used in thousands of careers.
 
-5.What's your major? What job are you going for? Ask professionals in your field where they use the math you're learning now.
+**In a few centuries.** In 1545, Italian mathematician Cardano pioneered complex numbers -- and called them useless. Today, complex numbers are indispensable in electrical engineering and computer graphics. The math you're working on today will be used to solve problems that you can't imagine.
 
-4.Theoretical math sometimes turns out to have practical uses.
+**For fun.** We are wired to play. We make games and puzzles out of math concepts and they often become game shows where lots of money is at stake. A whole branch of mathematics, game theory, is dedicated to analyzing winning strategies.
 
-3.For fun. People used to do math problems recreationally. Why not anymore? Find ways to make a game out of it.
-
-2.Numbers rule the digital world. Understanding math is crucial to understanding computers and how they affect our lives.
-
-1.**You will never "use" this.** People don't lift weights so they'll be prepared should, one day, somebody knock them over on the street and trap them under a barbell. You lift weights so that you can knock over a defensive lineman, or carry your groceries or lift your grandchildren without being sore the next day. You do math exercises so that you can improve your ability to think logically, so that you can be a better lawyer, doctor, architect, or parent. Math is mental weight training. It is a means to an end, (for most people), not an end in itself. - 9th grade algebra teacher, Dean Sherman
+**Never, at least not in the way you would think.** "People don't lift weights so they'll be prepared should, one day, somebody knock them over on the street and trap them under a barbell. You lift weights so that you can knock over a defensive lineman, or carry your groceries or lift your grandchildren without being sore the next day. You do math exercises so that you can improve your ability to think logically, so that you can be a better lawyer, doctor, architect, or parent. Math is mental weight training. It is a means to an end, (for most people), not an end in itself." - 9th grade algebra teacher, Dean Sherman
 
 ## Points are not the point!
 One goal of math is making good quantitative and qualitative measurements. For instance, your shopping experience is more than a number, but we often get asked "Rate your experience from 1-5 stars". In the same way, my job is to measure learning and proficiency, something that cannot be ultimately reduced to a number. But the school system does anyway and trains students to value that number, POINTS, as though points had virtue in and of themselves. They don't. Education shouldn't be about points. It should be about knowledge.
