@@ -64,9 +64,9 @@ C - CORRECT mistakes. Fix it! You will be less likely to make the same mistake a
 
 ## When will we use this?
 
-**Self-defense.** Double checking the math will help you avoid misleading [marketing](https://djt-online-ed.github.io/positive/pricefail.jpg), [graphs, news,](https://djt-online-ed.github.io/positive/graphfail.jpg), and worst of all, [statistics](https://www.tylervigen.com/spurious-correlations).
+**For self-defense.** Double checking the math will help you avoid misleading [marketing](https://djt-online-ed.github.io/positive/pricefail.jpg), [graphs, news,](https://djt-online-ed.github.io/positive/graphfail.jpg) and worst of all, [statistics](https://www.tylervigen.com/spurious-correlations).
 
-**Decrease dependence on technology.** Numbers rule the digital world. Understanding math is crucial to understanding computers and how they affect our lives. Once you understand the inner workings, you will know exactly what computers can and cannot do. There is nothing magic or mysterious about them.
+**To decrease your dependence on technology.** Numbers rule the digital world. Understanding math is crucial to understanding computers and how they affect our lives. Once you understand the inner workings, you will know exactly what computers can and cannot do. There is nothing magic or mysterious about them.
 
 **To open doors.** Students all over the world learn math, and that education enables them to travel to many places. Scholarships and generously-paying career fields make a math education valuable.
 
@@ -79,7 +79,7 @@ C - CORRECT mistakes. Fix it! You will be less likely to make the same mistake a
 **Never, at least not in the way you would think.** "People don't lift weights so they'll be prepared should, one day, somebody knock them over on the street and trap them under a barbell. You lift weights so that you can knock over a defensive lineman, or carry your groceries or lift your grandchildren without being sore the next day. You do math exercises so that you can improve your ability to think logically, so that you can be a better lawyer, doctor, architect, or parent. Math is mental weight training. It is a means to an end, (for most people), not an end in itself." - 9th grade algebra teacher, Dean Sherman
 
 ## Points are not the point!
-One goal of math is making good quantitative and qualitative measurements. For instance, your shopping experience is more than a number, but we often get asked "Rate your experience from 1-5 stars". In the same way, my job is to measure learning and proficiency, something that cannot be ultimately reduced to a number. But the school system does anyway and trains students to value that number, POINTS, as though points had virtue in and of themselves. They don't. Education shouldn't be about points. It should be about knowledge.
+My job is not "giver of points". One goal of math is making good quantitative and qualitative measurements. For instance, your shopping experience is more than a number, but we often get asked "Rate your experience from 1-5 stars". In the same way, my job is to measure learning and proficiency, something that cannot be ultimately reduced to a number. But the school system does anyway and trains students to value that number, POINTS, as though points had virtue in and of themselves. They don't. Education shouldn't be about points. It should be about knowledge.
 
 When I learned to drive, I was told to focus on the horizon, not the road directly in front of me. It wasn't that my immediate surroundings were unimportant, just that a big-picture view will incorporate them and make the journey smooth and purposeful. In the same way, if you're prepared, study the objectives, and ask questions, you will gain the necessary knowledge (the main thing) and the points will follow.
 
@@ -94,3 +94,5 @@ If something is getting in the way of doing your assigned work, let me know as s
 Think about a skill you've practiced enough times that you know it front and back and could teach it to others. By this point, you could say this about writing out the addition of 3-digit numbers or longer. This is an example of a skill you have mastered. You don't do it every day, but when you do, you don't have to review it. It's as automatic as breathing.
 
 I worked for some years at an after-school learning center called Kumon, which instilled in students a mastery of topics up through algebra through self-correcting and spaced repetition of problems. One of my professors here at WSU would assign problems but only give passing grades to correct solutions, but also gave ample feedback and allowed as many corrections as necessary. It was more work, but I learned more in that course than in any other, and that's why I adopted this homework procedure in my courses.
+
+**The only way to learn math is to do math.** 
