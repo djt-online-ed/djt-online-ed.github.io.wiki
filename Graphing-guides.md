@@ -97,3 +97,13 @@ Desmos has a 3d graphing suite at https://www.desmos.com/3d , but not vectors (y
 **Vector:** Vector(point as ordered triple). For instance, `Vector((1,2,3))`
 
 **Plane:** Linear equation in x,y,z. For instance, `5x-4y+3z=2`
+
+### Chapter 13
+
+The following commands are for Geogebra: https://www.geogebra.org/3d
+
+**Vector function:** Enter as an ordered triple of functions of t. For instance, `(2t+1, e^t, 1/t)`.
+
+**Osculating circle, TNB frame:** https://www.geogebra.org/m/kaGKS9BB
+
+**Osculating circle, 2D:** https://www.desmos.com/calculator/lpm3igzbhy
