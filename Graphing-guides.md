@@ -107,3 +107,15 @@ The following commands are for Geogebra: https://www.geogebra.org/3d
 **Osculating circle, TNB frame:** https://www.geogebra.org/m/kaGKS9BB
 
 **Osculating circle, 2D:** https://www.desmos.com/calculator/lpm3igzbhy
+
+### Chapter 14
+
+in progress
+
+### Chapter 15
+
+in progress
+
+### Chapter 16
+
+**Vector fields:** https://www.desmos.com/calculator/yhubcn7dij
