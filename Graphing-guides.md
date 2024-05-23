@@ -118,4 +118,6 @@ in progress
 
 ### Chapter 16
 
-**Vector fields:** https://www.desmos.com/calculator/yhubcn7dij
+**Vector fields 2D:** https://www.desmos.com/calculator/yhubcn7dij Here, M(x,y) and N(x,y) represent the two component functions of the overall vector function.
+
+**Vector fields 3D:** https://www.geogebra.org/m/u3xregNW
