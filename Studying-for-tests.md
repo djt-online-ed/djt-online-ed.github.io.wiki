@@ -19,6 +19,17 @@ _"How should I prepare?"_
 
 * Don't cram. Cramming does not work, especially not in the math discipline! My math classes are not merely about memorizing facts, they are about learning and practicing processes and sharpening problem-solving skills. The problem for most students is not a lack of time, but a lack of efficiency. Studying for 12 hours solid is an extremely inefficient use of time. You will learn more in less time by studying 1 hour a day each day.
 
+## The cost of cheating
+
+Most of the students in my classes are studying to be engineers. I cannot think of a field where cheating is more dangerous. Bridge collapses, aircraft malfunctions, all are the result of multiple engineers cheating at their jobs. The cost is millions of dollars and priceless lives. One of the worst such disasters is the Hyatt Regency walkway collapse in 1981 in Kansas City, Missouri. You can read about it at the following links:
+
+https://www.npr.org/2021/07/17/1016603199/one-of-the-deadliest-u-s-accidental-structural-collapses-happened-40-years-ago-t
+
+https://en.wikipedia.org/wiki/Hyatt_Regency_walkway_collapse
+
+Thankfully the actual stakes are much lower in the classroom. Use this time to practice proving that you, the individual, really know what you're doing. In the future, your job will depend on it.
+
+
 ## Links to some studying resources
 
 [Cornell Textbook-Reading strategies](https://lsc.cornell.edu/how-to-study/reading-strategies/textbook-reading-systems/) and [The Cornell Note-Taking System](https://lsc.cornell.edu/how-to-study/taking-notes/cornell-note-taking-system/) - You should take notes in whatever way works for you, but does it work? Consider this note taking strategy.
