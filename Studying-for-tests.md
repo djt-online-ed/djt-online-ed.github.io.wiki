@@ -27,7 +27,7 @@ https://www.npr.org/2021/07/17/1016603199/one-of-the-deadliest-u-s-accidental-st
 
 https://en.wikipedia.org/wiki/Hyatt_Regency_walkway_collapse
 
-Thankfully the actual stakes are much lower in the classroom. Use this time to practice proving that you, the individual, really know what you're doing. In the future, your job will depend on it.
+Thankfully the actual stakes are much lower in the classroom. Use this time to practice proving that you, the individual, really know what you're doing. In the future, many peoples' lives will depend on it.
 
 
 ## Links to some studying resources
