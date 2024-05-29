@@ -100,9 +100,11 @@ Desmos has a 3d graphing suite at https://www.desmos.com/3d , but not vectors (y
 
 ### Chapter 13
 
-The following commands are for Geogebra: https://www.geogebra.org/3d
+The following commands are for Desmos 3d: https://www.desmos.com/3d
 
 **Vector function:** Enter as an ordered triple of functions of t. For instance, `(2t+1, e^t, 1/t)`.
+
+**Vector function trace point:** Enter the vector function as above, but with capital T in place of every t. Create a slider for T when prompted. Drag the slider for T to move the point along the curve.
 
 **Osculating circle, TNB frame:** https://www.geogebra.org/m/kaGKS9BB
 
