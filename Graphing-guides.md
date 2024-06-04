@@ -102,9 +102,13 @@ Desmos has a 3d graphing suite at https://www.desmos.com/3d , but not vectors (y
 
 The following commands are for Desmos 3d: https://www.desmos.com/3d
 
-**Vector function:** Enter as an ordered triple of functions of t. For instance, `(2t+1, e^t, 1/t)`.
+**Vector function:** Desmos interprets `<>` as inequality signs, not angle brackets. Enter as an ordered triple of functions of t surrounded by parentheses. For instance, `(2t+1, e^t, 1/t)`.
 
-**Vector function trace point:** Enter the vector function as above, but with capital T in place of every t. Create a slider for T when prompted. Drag the slider for T to move the point along the curve.
+**Vector function trace:** In the above, enter c as the upper bound of t and create a slider for c when prompted. Drag or animate the slider for c to draw the curve.
+
+**Vector function trace point:** Enter in a new row the vector function as above, but with capital T in place of every t. Create a slider for T when prompted. Drag (or animate) the slider for T to move the point along the curve.
+
+**Tangent line:** The tangent line to $\textbf{r}(t)$ at a given point $t=c$ can be drawn by finding the points $\textbf{r}(c)$ and $\textbf{r}'(c)$ and entering the line $\textbf{r}(c)$ + $\textbf{r}'(c)t$.
 
 **Osculating circle, TNB frame:** https://www.geogebra.org/m/kaGKS9BB
 
