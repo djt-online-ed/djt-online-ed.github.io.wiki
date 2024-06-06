@@ -112,9 +112,13 @@ The following commands are for Desmos 3d: https://www.desmos.com/3d
 
 **Unit tangent:** Enter $\textbf{r}(c)$ + $\textbf{T}(c)t$, that is, $\textbf{r}(c)$ + $\dfrac{\textbf{r}'(c)}{|\textbf{r}'(c)|}t$. Leave the default bounds 0 < t < 1.
 
-**Osculating circle, TNB frame:** https://www.geogebra.org/m/kaGKS9BB
+**TNB/Frenet frame:** https://www.desmos.com/3d/1513142bf3
 
 **Osculating circle, 2D:** https://www.desmos.com/calculator/lpm3igzbhy
+
+**Osculating circle, 3D:** https://www.desmos.com/3d/0b83611338
+
+**Osculating circle + TNB/Frenet frame:** https://www.geogebra.org/m/kaGKS9BB
 
 ### Chapter 14
 
