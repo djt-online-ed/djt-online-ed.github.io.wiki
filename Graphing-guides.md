@@ -84,7 +84,7 @@ Desmos doesn't yet have complex numbers built-in, but Geogebra does. The command
 
 ### Chapter 12
 
-Desmos has a 3d graphing suite at https://www.desmos.com/3d , but not vectors (yet), so the following commands are for Geogebra: https://www.geogebra.org/3d
+In https://www.desmos.com/3d :
 
 **Point:** Enter as an ordered triple. For instance, `(1,2,3)`
 
@@ -94,13 +94,13 @@ Desmos has a 3d graphing suite at https://www.desmos.com/3d , but not vectors (y
 
 **Line:** Symmetric equations in x,y,z. For instance, `(x-1)/5 = (y+2)/4 = z/3`
 
-**Vector:** Vector(point as ordered triple). For instance, `Vector((1,2,3))`
+**Vector:** vector(initial point, terminal point). For instance, `vector((1,2,3),(4,5,0))` .
 
 **Plane:** Linear equation in x,y,z. For instance, `5x-4y+3z=2`
 
 ### Chapter 13
 
-The following commands are for Desmos 3d: https://www.desmos.com/3d
+In Desmos 3D: https://www.desmos.com/3d
 
 **Vector function:** Desmos interprets `<>` as inequality signs, not angle brackets. Enter as an ordered triple of functions of t surrounded by parentheses. For instance, `(2t+1, e^t, 1/t)`. 
 
