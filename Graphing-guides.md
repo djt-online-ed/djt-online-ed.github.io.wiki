@@ -120,7 +120,9 @@ The following commands are for Desmos 3d: https://www.desmos.com/3d
 
 ### Chapter 14
 
-in progress
+**Contour plot:** https://www.desmos.com/3d/a92807f241
+
+
 
 ### Chapter 15
 
