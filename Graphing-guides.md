@@ -122,7 +122,7 @@ The following commands are for Desmos 3d: https://www.desmos.com/3d
 
 **Contour plot:** https://www.desmos.com/3d/a92807f241
 
-
+**Partial derivatives and tangent plane:** https://www.desmos.com/3d/7vdxbpf9wb
 
 ### Chapter 15
 
