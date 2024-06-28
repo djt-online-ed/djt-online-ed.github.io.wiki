@@ -79,5 +79,10 @@ From assorted sources, unless otherwise noted
 |![](https://djt-online-ed.github.io/nonsense/deal2.jpg)|
 |:-:|
 
+
+## Favorite XKCDs
+|![](https://imgs.xkcd.com/comics/bad_map_projection_exterior_kansas.png)|
+|:-:|
+
 ## [Look at this graaaaaaph](https://djt-online-ed.github.io/nonsense/lookatthisgraph.mp4)
 
