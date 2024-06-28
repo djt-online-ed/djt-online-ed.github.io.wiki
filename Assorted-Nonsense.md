@@ -81,7 +81,20 @@ From assorted sources, unless otherwise noted
 
 
 ## Favorite XKCDs
-|![](https://imgs.xkcd.com/comics/bad_map_projection_exterior_kansas.png)|
+
+|![https://xkcd.com/2821](https://imgs.xkcd.com/comics/path_minimization.png)|
+|:-:|
+
+|![https://xkcd.com/2861](https://imgs.xkcd.com/comics/x_value.png)|
+|:-:|
+
+|![https://xkcd.com/2922](https://imgs.xkcd.com/comics/pub_trivia.png)|
+|:-:|
+
+|![https://xkcd.com/2936](https://imgs.xkcd.com/comics/exponential_growth.png)|
+|:-:|
+
+|![https://xkcd.com/2951](https://imgs.xkcd.com/comics/bad_map_projection_exterior_kansas.png)|
 |:-:|
 
 ## [Look at this graaaaaaph](https://djt-online-ed.github.io/nonsense/lookatthisgraph.mp4)
