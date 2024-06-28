@@ -122,11 +122,11 @@ In Desmos 3D: https://www.desmos.com/3d
 
 **Contour plot:** https://www.desmos.com/3d/a92807f241
 
-**Partial derivatives and tangent plane:** https://www.desmos.com/3d/7vdxbpf9wb
+**Partial derivatives, tangent plane, directional derivatives:** https://www.desmos.com/3d/y1ti6yulzk
 
 ### Chapter 15
 
-in progress
+**Double integrals:** https://www.desmos.com/3d/vkhldtondp
 
 ### Chapter 16
 
