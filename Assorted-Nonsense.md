@@ -97,5 +97,8 @@ From assorted sources, unless otherwise noted
 |![https://xkcd.com/2951](https://imgs.xkcd.com/comics/bad_map_projection_exterior_kansas.png)|
 |:-:|
 
+|![https://xkcd.com/2954](https://imgs.xkcd.com/comics/bracket_symbols.png)|
+|:-:|
+
 ## [Look at this graaaaaaph](https://djt-online-ed.github.io/nonsense/lookatthisgraph.mp4)
 
