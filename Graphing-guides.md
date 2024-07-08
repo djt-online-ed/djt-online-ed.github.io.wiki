@@ -122,7 +122,7 @@ In Desmos 3D: https://www.desmos.com/3d
 
 **Contour plot:** https://www.desmos.com/3d/a92807f241
 
-**Partial derivatives, tangent plane, directional derivatives:** https://www.desmos.com/3d/y1ti6yulzk
+**Partial derivatives, tangent plane, directional derivatives:** https://www.desmos.com/3d/ae3izhvyk6
 
 ### Chapter 15
 
