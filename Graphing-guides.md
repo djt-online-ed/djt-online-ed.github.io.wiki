@@ -1,4 +1,4 @@
-Mathvault's [Desmos: A definitive guide on graphing and computing](https://mathvault.ca/desmos-guide/) is a great introduction to using Desmos. I often use Desmos and other applications in class to demonstrate, so here is a reference for myself and for you to play with it, organized by corresponding class textbook and chapter. Links to specific Desmos visualizations are (c) their respective creators.
+Mathvault's [Desmos: A definitive guide on graphing and computing](https://mathvault.ca/desmos-guide/) is a great introduction to using Desmos. I often use Desmos, Geogebra, and other applications in class to demonstrate, so here is a reference for myself and for you to play with it, organized by corresponding class textbook and chapter. Links to specific visualizations are (c) their respective creators.
 
 ## Trigonometry (Larson, 11th edition)
 
