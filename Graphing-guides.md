@@ -132,7 +132,7 @@ In Desmos 3D: https://www.desmos.com/3d
 
 ### Chapter 16
 
-**Vector fields 2D, and line integrals over them:** https://www.desmos.com/calculator/hvg4ttk02o
+**Vector fields 2D, and line integrals over them:** https://www.desmos.com/calculator/nkcvattluq
 
 **Vector fields 3D:** https://www.geogebra.org/m/u3xregNW
 
