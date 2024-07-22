@@ -132,8 +132,8 @@ In Desmos 3D: https://www.desmos.com/3d
 
 ### Chapter 16
 
-**Vector fields 2D, line integrals, div/curl:** https://www.desmos.com/calculator/53riovzicf
+**2D Vector fields, line integrals, div/curl:** https://www.desmos.com/calculator/53riovzicf
 
-**Vector fields 3D:** https://www.geogebra.org/m/u3xregNW
+**3D Vector fields:** https://www.geogebra.org/m/u3xregNW
 
-**Parametric surfaces:** https://www.geogebra.org/m/BjV7cNwb
+**Parametric surfaces:** https://www.desmos.com/3d/fajt0lvaty
