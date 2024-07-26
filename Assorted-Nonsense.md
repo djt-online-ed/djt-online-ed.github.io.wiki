@@ -82,10 +82,10 @@ From assorted sources, unless otherwise noted
 
 ## Favorite XKCDs
 
-|![https://xkcd.com/2821](https://imgs.xkcd.com/comics/path_minimization.png)|
+|![https://xkcd.com/2779/](https://imgs.xkcd.com/comics/exoplanet_high_5.png)|
 |:-:|
 
-|![https://xkcd.com/2861](https://imgs.xkcd.com/comics/x_value.png)|
+|![https://xkcd.com/2821](https://imgs.xkcd.com/comics/path_minimization.png)|
 |:-:|
 
 |![https://xkcd.com/2922](https://imgs.xkcd.com/comics/pub_trivia.png)|
