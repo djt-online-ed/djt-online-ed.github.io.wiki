@@ -82,6 +82,12 @@ From assorted sources, unless otherwise noted
 
 ## Favorite XKCDs
 
+|![https://xkcd.com/2735/](https://imgs.xkcd.com/comics/coordinate_plane_closure.png)|
+|:-:|
+
+|![https://xkcd.com/2748/](https://imgs.xkcd.com/comics/radians_are_cursed.png)|
+|:-:|
+
 |![https://xkcd.com/2779/](https://imgs.xkcd.com/comics/exoplanet_high_5.png)|
 |:-:|
 
