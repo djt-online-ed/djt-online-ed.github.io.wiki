@@ -34,10 +34,16 @@ Thankfully the actual stakes are much lower in the classroom. Use this time to p
 
 [Cornell Textbook-Reading strategies](https://lsc.cornell.edu/how-to-study/reading-strategies/textbook-reading-systems/) and [The Cornell Note-Taking System](https://lsc.cornell.edu/how-to-study/taking-notes/cornell-note-taking-system/) - You should take notes in whatever way works for you, but does it work? Consider this note taking strategy.
 
-[How to remember anything forever-ish](https://ncase.me/remember/) by Nicky Case - This method is suited for fact memorization rather than problem solving, but simple facts show up in math just as in any other discipline.
-
 [How to study math](http://tutorial.math.lamar.edu/Extras/StudyMath/HowToStudyMath.aspx) - Everyone should read this! Whether you do well or poor, whether you tend to study for 12 hours a night or 0, everyone can benefit from reading about these.
 
 [Khan Academy](https://www.khanacademy.org/) - Here you can read and watch lessons, and practice many kinds of problems in just about every mathematical area.
 
 [How to figure your grade](http://members.logical.net/~marshall/uab/howtocalculategrade.html) - There are many resources like this online, here is just one of them.
+
+## Spaced Repetition, Anki, and a few decks I made
+
+[How to remember anything forever-ish](https://ncase.me/remember/) by Nicky Case is an interactive explanation of a learning method called spaced repetition and the science that proves its effectiveness. I use it all the time to study things I don't know about so that I can dominate at trivia night. Many flash card apps exist, but Anki is a free open source app you can download at https://apps.ankiweb.net/ for Windows, Mac, or Linux. 
+
+If you want to study on mobile, phone app versions of Anki seem to exist (check if they're legit) but you don't need them. All you need is a browser. Once you download Anki and some shared decks to study like the ones below, create an account at Ankiweb, sync it, and you can do it all in browser. (See the Anki docs for how to do this.)
+
+(Working on some decks, stay tuned)
