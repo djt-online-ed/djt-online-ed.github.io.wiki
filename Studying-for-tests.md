@@ -17,7 +17,7 @@ _"How should I prepare?"_
 
 * Budget all of your time. As I say at the start of the semester, the credit hour is not just a number. It indicates how much work you can expect to need to do in order to succeed. A fuller explanation of the credit hour is in the syllabus. Before the semester begins, look at your schedule. If you work full time, take a full time course load, and have family obligations, can you handle it all? Or will one or more of those areas start to suffer?
 
-* Don't cram. Cramming does not work, especially not in the math discipline! My math classes are not merely about memorizing facts, they are about learning and practicing processes and sharpening problem-solving skills. The problem for most students is not a lack of time, but a lack of efficiency. Studying for 12 hours solid is an extremely inefficient use of time. You will learn more in less time by studying 1 hour a day each day.
+* Don't cram. Cramming does not work, especially not in the math discipline! My math classes are not merely about memorizing facts, they are about learning and practicing processes and sharpening problem-solving skills. The problem for most students is not a lack of time, but a lack of efficiency. Studying for 12 hours solid is an extremely inefficient use of time. You will learn more in less time by studying an hour or two per day each day.
 
 ## The cost of cheating
 
@@ -27,7 +27,7 @@ https://www.npr.org/2021/07/17/1016603199/one-of-the-deadliest-u-s-accidental-st
 
 https://en.wikipedia.org/wiki/Hyatt_Regency_walkway_collapse
 
-Thankfully the actual stakes are much lower in the classroom. Use this time to practice proving that you, the individual, really know what you're doing. In the future, many peoples' lives will depend on it.
+Thankfully the actual stakes are much lower in the classroom. Use this time to practice proving that you, the individual, really know what you're doing. In the future, peoples' lives may depend on it.
 
 
 ## Links to some studying resources
