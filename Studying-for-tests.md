@@ -40,10 +40,14 @@ Thankfully the actual stakes are much lower in the classroom. Use this time to p
 
 [How to figure your grade](http://members.logical.net/~marshall/uab/howtocalculategrade.html) - There are many resources like this online, here is just one of them.
 
+But the _ultimate_ way to study facts is...
+
 ## Spaced Repetition, Anki, and a few decks I made
 
 [How to remember anything forever-ish](https://ncase.me/remember/) by Nicky Case is an interactive explanation of a learning method called spaced repetition and the science that proves its effectiveness. I use it all the time to study things I don't know about so that I can dominate at trivia night. Many flash card apps exist, but Anki is a free open source app you can download at https://apps.ankiweb.net/ for Windows, Mac, or Linux. 
 
-If you want to study on mobile, phone app versions of Anki seem to exist (check if they're legit) but you don't need them. All you need is a browser. Once you download Anki and some shared decks to study like the ones below, create an account at Ankiweb, sync it, and you can do it all in browser. (See the Anki docs for how to do this.)
+If you want to study on mobile, phone app versions of Anki seem to exist (check if they're legit) but you don't need them. All you need is a browser. Once you download Anki and some shared decks to study like the ones below, create an account at Ankiweb, sync it, and you can do it all in browser. Also, you can add your own notes to these packs if there's additional things you want to remember. (See the Anki docs for how to do this.)
 
-(Working on some decks, stay tuned)
+Essential trigonometry facts and identities: WIP
+
+Essential Calc I derivatives and antiderivatives: WIP
