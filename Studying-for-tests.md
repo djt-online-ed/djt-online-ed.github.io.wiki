@@ -49,5 +49,9 @@ But the _ultimate_ way to study facts is...
 If you want to study on mobile, phone app versions of Anki seem to exist (check if they're legit) but you don't need them. All you need is a browser. Once you download Anki and some shared decks to study like the ones below, create an account at Ankiweb, sync it, and you can do it all in browser. Also, you can add your own notes to these packs if there's additional things you want to remember. (See the Anki docs for how to do this.)
 
 [Algebra facts](https://djt-online-ed.github.io/practice/djt-online-ed__Algebra%20facts.apkg)
+
 [Trig facts](https://djt-online-ed.github.io/practice/djt-online-ed__Trig%20identities.apkg) (Prioritize cards labeled Fundamental)
+
 [Calc I Facts](https://djt-online-ed.github.io/practice/djt-online-ed__Calc%20I%20facts.apkg)
+
+All packs were last updated 2024-08-19. Please let me know if you run into technical issues OR if there is an error in the cards.
