@@ -55,3 +55,11 @@ If you want to study on mobile, phone app versions of Anki seem to exist (check 
 [Calc I Facts](https://djt-online-ed.github.io/practice/djt-online-ed__Calc%20I%20facts.apkg)
 
 All packs were last updated 2024-08-19. Please let me know if you run into technical issues OR if there is an error in the cards.
+
+How to use:
+1. On a desktop/laptop, download and install Anki from https://apps.ankiweb.net/
+2. Download one or more of the packs linked above
+3. Open Anki, choose "Import Deck", choose a downloaded pack
+4. Study the deck. For each card, say the answer out loud, then choose "Show Answer".
+5. If you missed the answer even slightly, select "Again". If you got it right, select "Hard", "Good", or "Easy" depending on how long it took you to remember. The times given under each button are when it will show you that card again. 
+6. Continue until it says done, then do it again tomorrow. Do this throughout the semester.
