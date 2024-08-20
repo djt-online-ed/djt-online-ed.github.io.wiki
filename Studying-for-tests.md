@@ -13,7 +13,9 @@ I do try to provide a list of review problems from the book before every test. T
 
 _"How should I prepare?"_
 
-* Study the objectives. I write all notes, homework, reviews, and tests based on the objectives list in the syllabus. In general, do good study habits. Take breaks, eat snacks, get enough sleep. See the links section below for a site on the specifics of math study habits.
+* Study the objectives. I write all notes, homework, reviews, and tests based on the objectives list in the syllabus. 
+
+* Do good study habits. Take breaks, eat snacks, get enough sleep. See the links section below for a site on the specifics of math study habits.
 
 * Budget all of your time. As I say at the start of the semester, the credit hour is not just a number. It indicates how much work you can expect to need to do in order to succeed. A fuller explanation of the credit hour is in the syllabus. Before the semester begins, look at your schedule. If you work full time, take a full time course load, and have family obligations, can you handle it all? Or will one or more of those areas start to suffer?
 
