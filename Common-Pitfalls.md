@@ -23,6 +23,7 @@ Here is what you should be able to do easily without a calculator. I take off po
 * I will not ask you to do anything by hand that requires a calculator. For instance, I may ask you to simplify $\sqrt{12}$ to get $2\sqrt{3}$, but you will never need to work out a decimal approximation of either one of these by hand. (There is an algorithm to do square roots by hand, but I don't know it by heart yet.) 
 * In the end, if you're not sure, first read the instructions. If still stuck, ask me. During a test I can answer questions about instructions or answer format.
 
+When doing work with a calculator, only round/approximate the FINAL answer, not any numbers in between. Use exact form as often as practical. If you must approximate in the middle of calculations, use plenty of decimal accuracy (e.g. 6 decimal places) and only round to 2 decimal places in the final answer. If we round off in the middle of calculations, the error introduced is carried forward ("error propagation") and may affect the final answer drastically. For instance, with function $f(x)=x^{10}$, the difference between 1.41 and 1.414 is small, but the difference between the output values is nearly 1: $1.41^{10}=31.059261594$, while $1.414^{10}=31.951709176$
 
 ## When to distribute
 
