@@ -82,6 +82,10 @@ From assorted sources, unless otherwise noted
 
 ## Favorite XKCDs
 
+
+|![https://xkcd.com/2689/](https://imgs.xkcd.com/comics/fermats_first_theorem.png)|
+|:-:|
+
 |![https://xkcd.com/2735/](https://imgs.xkcd.com/comics/coordinate_plane_closure.png)|
 |:-:|
 
@@ -94,9 +98,6 @@ From assorted sources, unless otherwise noted
 |![https://xkcd.com/2821](https://imgs.xkcd.com/comics/path_minimization.png)|
 |:-:|
 
-|![https://xkcd.com/2922](https://imgs.xkcd.com/comics/pub_trivia.png)|
-|:-:|
-
 |![https://xkcd.com/2936](https://imgs.xkcd.com/comics/exponential_growth.png)|
 |:-:|
 
@@ -104,6 +105,9 @@ From assorted sources, unless otherwise noted
 |:-:|
 
 |![https://xkcd.com/2954](https://imgs.xkcd.com/comics/bracket_symbols.png)|
+|:-:|
+
+|![https://xkcd.com/2974](https://imgs.xkcd.com/comics/storage_tanks.png)|
 |:-:|
 
 ## [Look at this graaaaaaph](https://djt-online-ed.github.io/nonsense/lookatthisgraph.mp4)
