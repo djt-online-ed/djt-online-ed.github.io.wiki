@@ -63,3 +63,12 @@ How to use:
 4. Study the deck. For each card, say the answer out loud, then choose "Show Answer".
 5. If you missed the answer even slightly, select "Again". (Even if you knew it for a long time!) If you got it right, select "Hard", "Good", or "Easy" depending on how long it took you to remember. The times given under each button are when it will show you that card again. 
 6. Continue until it says done, then do it again tomorrow. Do this throughout the semester.
+
+## Some more automated practice
+
+[Algebra distribution](https://djt-online-ed.github.io/practice/distrib.html)
+
+[Trig facts](https://djt-online-ed.github.io/practice/trig.html)
+
+[Inverse trig facts](https://djt-online-ed.github.io/practice/invtrig.html)
+
