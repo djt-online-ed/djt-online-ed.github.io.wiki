@@ -36,11 +36,11 @@ Thankfully the actual stakes are much lower in the classroom. Use this time to p
 
 [Cornell Textbook-Reading strategies](https://lsc.cornell.edu/how-to-study/reading-strategies/textbook-reading-systems/) and [The Cornell Note-Taking System](https://lsc.cornell.edu/how-to-study/taking-notes/cornell-note-taking-system/) - You should take notes in whatever way works for you, but does it work? Consider this note taking strategy.
 
-[How to study math](http://tutorial.math.lamar.edu/Extras/StudyMath/HowToStudyMath.aspx) - Everyone should read this! Whether you do well or poor, whether you tend to study for 12 hours a night or 0, everyone can benefit from reading about these.
+[How to study math](http://tutorial.math.lamar.edu/Extras/StudyMath/HowToStudyMath.aspx) - Whether you do well or poor, whether you tend to study for 12 hours a night or 0, everyone can benefit from reading about these.
 
 [Khan Academy](https://www.khanacademy.org/) - Here you can read and watch lessons, and practice many kinds of problems in just about every mathematical area.
 
-[How to figure your grade](https://www.calculator.net/grade-calculator.html) - There are many resources like this online, here is one of them.
+[How to figure your grade](https://www.calculator.net/grade-calculator.html) - Use this to calculate your grade. If you get something substantially different from what Blackboard calculates, show me and I'll try to remedy it.
 
 ## Spaced Repetition, Anki, and a few decks I made
 
