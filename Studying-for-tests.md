@@ -61,5 +61,5 @@ How to use:
 2. Download one or more of the packs linked above
 3. Open Anki, choose "Import Deck", choose a downloaded pack
 4. Study the deck. For each card, say the answer out loud, then choose "Show Answer".
-5. If you missed the answer even slightly, select "Again". If you got it right, select "Hard", "Good", or "Easy" depending on how long it took you to remember. The times given under each button are when it will show you that card again. 
+5. If you missed the answer even slightly, select "Again". (Even if you knew it for a long time!) If you got it right, select "Hard", "Good", or "Easy" depending on how long it took you to remember. The times given under each button are when it will show you that card again. 
 6. Continue until it says done, then do it again tomorrow. Do this throughout the semester.
