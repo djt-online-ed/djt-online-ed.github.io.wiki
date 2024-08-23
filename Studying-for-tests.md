@@ -40,7 +40,7 @@ Thankfully the actual stakes are much lower in the classroom. Use this time to p
 
 [Khan Academy](https://www.khanacademy.org/) - Here you can read and watch lessons, and practice many kinds of problems in just about every mathematical area.
 
-[How to figure your grade](http://members.logical.net/~marshall/uab/howtocalculategrade.html) - There are many resources like this online, here is just one of them.
+[How to figure your grade](https://www.calculator.net/grade-calculator.html) - There are many resources like this online, here is one of them.
 
 ## Spaced Repetition, Anki, and a few decks I made
 
