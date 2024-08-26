@@ -60,6 +60,26 @@ Another very common error is canceling, specifically, the reducing of a rational
 |$\dfrac{(x-5)(x-1)}{(x-5)(x+5)}$|Here is the same expression after the numerator and denominator are each factored, written as products. Since division undoes multiplication, (x-5) can be cancelled from the numerator and denominator.|
 |$\dfrac{x-1}{x+5}$|We are done. Resist once again the temptation to cross out x's! (x-1) and (x+5) are factors of this and the previous expression's numerator and denominator respectively, while x and 1 and 5 are terms and cannot cancel.|
 
+## Is it a polynomial?
+Polynomials are a key object in algebra and calculus and it's important to draw a clear line between polynomials and non-polynomials. There are a few ways to build the idea. We will focus on polynomials of one variable.
+A **monomial** is a product of real constants and variables to positive-integer powers.
+| Monomials | Not monomials |
+|:-:|:-:|
+| $5$ <br> $x$ <br> $x^2$ <br> $\frac53x^9$ <br> $\pi x^5$ | $5+x$ <br> $x^{5/2}$ <br> $3/x$ <br> $\sqrt{x}$ <br> $5x^{-2}$ <br> $(3i+2)x$|
+
+Notice that in a monomial there is only multiplication. Division only takes place in the constants (which we call **coefficients**), if anywhere. 
+A **polynomial** is a sum of monomials, called **terms**. If there is even one non-monomial in the sum, the sum is not a polynomial.
+
+| Polynomials | Not polynomials |
+|:-:|:-:|
+|Any monomial <br> $x+5$ <br> $5x^2 + 3x - \frac12$ <br> $9x^8 - 7x^6 + 5x^4 - 3x^2 + 2x - 1$  | $x^{5/2} + \sqrt{x}$ <br> $x^3 - x^2 + x^{-1}$ <br> $\dfrac{x^2+1}{x^2-1}$ |
+
+Complicating an expression risks but does not guarantee losing its polynomialness. For instance, $(x+4)(x+3)$ is a polynomial, but we can only know this by expanding it to $x^2 + 7x + 12$ and verifying that all coefficients are real and all powers are positive integers. This is why there is a standard form to write polynomials, which appears in most textbooks as:
+
+$a_n x^n + a_{n-1} x^{n-1} + a_{n-2} x^{n-2} + ... + a_2 x^2 + a_1 x + a_0$
+
+This is an **nth-degree polynomial**. $a_n, a_{n-1}, a_{n-2} ... a_2, a_1, a_0$ are all just constants (the subscripts are nametags telling which term they belong to.) We require $a_n$ to be nonzero, but any other constants can be zero. For instance, if the polynomial was $x^5 - x^2$, we have $a_5 = 1$, $a_2 = -1$, and $a_4 = a_3 = a_1 = a_0 = 0$.
+
 ## Zero-Product Property
 If it's known that the product of two numbers is zero, what can be known about the numbers? A bit of thinking should lead us to the answer: at least one of the numbers must be zero. Or: If $ab=0$, then $a=0$ or $b=0$. This is called the zero-product property because zero is the ONLY product for which this property holds.
 
