@@ -78,7 +78,9 @@ Rewriting an expression can clarify or muddy whether it is a polynomial. For ins
 
 $\LARGE a_n x^n + a_{n-1} x^{n-1} + a_{n-2} x^{n-2} + ... + a_2 x^2 + a_1 x + a_0$
 
-This is an **nth-degree polynomial**. $a_n, a_{n-1}, a_{n-2} ... a_2, a_1, a_0$ are all just constants (the subscripts are nametags telling which term they belong to.) We require $a_n$ to be nonzero, but any other constants can be zero. For instance, if the polynomial was $x^5 - x^2$, we have $a_5 = 1$, $a_2 = -1$, and $a_4 = a_3 = a_1 = a_0 = 0$. ALL polynomials fit this mold without exception. If something does not, it is not a polynomial.
+This is an **nth-degree polynomial**. $n$ is an integer and all powers are integers, and the terms are written in descending order of degree. $a_n, a_{n-1}, a_{n-2} ... a_2, a_1, a_0$ are all just constants (the subscripts are name tags telling which term they belong to.) We require $a_n$ to be nonzero, but any other constants can be zero. For instance, if the polynomial was $x^5 - x^2$, we have $a_5 = 1$, $a_2 = -1$, and $a_4 = a_3 = a_1 = a_0 = 0$. ALL polynomials fit this mold without exception. If something does not, it is not a polynomial.
+
+Polynomials in multiple variables require some tweaks in the definition, but these are consistent with the above rules. A monomial is the product of a real coefficient and one or more variables to natural powers. The degree of a monomial is the sum of the powers of the variables. For instance, $6x^5y^2z$ is a monomial, and its degree is $5+2+1 = 8$. A polynomial is still a sum of monomials and its degree is still the largest degree of any term. The degree of $4xyz + y^2 + w$ is 3. It's trickier to organize these, but in general it's possible to keep it in descending order of degree.
 
 ## Zero-Product Property
 If it's known that the product of two numbers is zero, what can be known about the numbers? A bit of thinking should lead us to the answer: at least one of the numbers must be zero. Or: If $ab=0$, then $a=0$ or $b=0$. This is called the zero-product property because zero is the ONLY product for which this property holds.
