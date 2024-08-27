@@ -62,23 +62,23 @@ Another very common error is canceling, specifically, the reducing of a rational
 
 ## Is it a polynomial?
 Polynomials are a key object in algebra and calculus and it's important to draw a clear line between polynomials and non-polynomials. There are a few ways to build the idea. We will focus on polynomials of one variable.
-A **monomial** is a product of real constants and variables to positive-integer powers.
+
+A **monomial** is a product of a real constant (the **coefficient**) and the variable to a natural-numbered (integer $\geq 0$) power (the **degree**). There are no exceptions. Every monomial in the table below has a coefficient and a degree.
 | Monomials | Not monomials |
 |:-:|:-:|
-| $5$ <br> $x$ <br> $x^2$ <br> $\frac53x^9$ <br> $\pi x^5$ | $5+x$ <br> $x^{5/2}$ <br> $3/x$ <br> $\sqrt{x}$ <br> $5x^{-2}$ <br> $(3i+2)x$|
+| $2x^5$ <br> $5$ <br> $x$ <br> $-x^2$ <br> $\frac53x^9$ <br> $(\pi + \sqrt{2})x^{100}$ | $5+x$ <br> $x^{5/2}$ <br> $3/x$ <br> $\sqrt{x}$ <br> $5x^{-2}$ <br> $(3i+2)x$|
 
-Notice that in a monomial there is only multiplication. Division only takes place in the constants (which we call **coefficients**), if anywhere. 
-A **polynomial** is a sum of monomials, called **terms**. If there is even one non-monomial in the sum, the sum is not a polynomial.
+A **polynomial** is a sum of monomials, called **terms**. If there is even one non-monomial in the sum, the sum is not a polynomial. There are no exceptions. Complicating an expression with additional functions risks its polynomial status.
 
 | Polynomials | Not polynomials |
 |:-:|:-:|
 |Any monomial <br> $x+5$ <br> $5x^2 + 3x - \frac12$ <br> $9x^8 - 7x^6 + 5x^4 - 3x^2 + 2x - 1$  | $x^{5/2} + \sqrt{x}$ <br> $x^3 - x^2 + x^{-1}$ <br> $\dfrac{x^2+1}{x^2-1}$ |
 
-Complicating an expression risks but does not guarantee losing its polynomialness. For instance, $(x+4)(x+3)$ is a polynomial, but we can only know this by expanding it to $x^2 + 7x + 12$ and verifying that all coefficients are real and all powers are positive integers. This is why there is a standard form to write polynomials, which appears in most textbooks as:
+Rewriting an expression can clarify or muddy whether it is a polynomial. For instance, is $(x+4)(x+3)$ a polynomial? We can know by expanding it to $x^2 + 7x + 12$ and verifying that yes, all coefficients are real and all degrees are positive integers. This is why there is a standard form to write polynomials, which appears in most textbooks as:
 
-$a_n x^n + a_{n-1} x^{n-1} + a_{n-2} x^{n-2} + ... + a_2 x^2 + a_1 x + a_0$
+$\LARGE a_n x^n + a_{n-1} x^{n-1} + a_{n-2} x^{n-2} + ... + a_2 x^2 + a_1 x + a_0$
 
-This is an **nth-degree polynomial**. $a_n, a_{n-1}, a_{n-2} ... a_2, a_1, a_0$ are all just constants (the subscripts are nametags telling which term they belong to.) We require $a_n$ to be nonzero, but any other constants can be zero. For instance, if the polynomial was $x^5 - x^2$, we have $a_5 = 1$, $a_2 = -1$, and $a_4 = a_3 = a_1 = a_0 = 0$.
+This is an **nth-degree polynomial**. $a_n, a_{n-1}, a_{n-2} ... a_2, a_1, a_0$ are all just constants (the subscripts are nametags telling which term they belong to.) We require $a_n$ to be nonzero, but any other constants can be zero. For instance, if the polynomial was $x^5 - x^2$, we have $a_5 = 1$, $a_2 = -1$, and $a_4 = a_3 = a_1 = a_0 = 0$. ALL polynomials fit this mold without exception. If something does not, it is not a polynomial.
 
 ## Zero-Product Property
 If it's known that the product of two numbers is zero, what can be known about the numbers? A bit of thinking should lead us to the answer: at least one of the numbers must be zero. Or: If $ab=0$, then $a=0$ or $b=0$. This is called the zero-product property because zero is the ONLY product for which this property holds.
