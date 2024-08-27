@@ -72,7 +72,7 @@ A **polynomial** is a sum of one or more monomials, called **terms**. If there i
 
 | Polynomials | Not polynomials |
 |:-:|:-:|
-|x^5 <br> $x+5.4$ <br> $5x^2 + 3x - \frac12$ <br> $9x^8 - 7x^6 + 5x^4 - 3x^2 + 2\pi x - 1$  | $x^{5/2} + \sqrt{x}$ <br> $x^3 - x^2 + x^{-1}$ <br> $\dfrac{x^2+1}{x^2-1}$ |
+|$x^5$ <br> $x+5.4$ <br> $5x^2 + 3x - \frac12$ <br> $9x^8 - 7x^6 + 5x^4 - 3x^2 + 2\pi x - 1$  | $x^{5/2} + \sqrt{x}$ <br> $x^3 - x^2 + x^{-1}$ <br> $\dfrac{x^2+1}{x^2-1}$ |
 
 Rewriting an expression can clarify or muddy whether it is a polynomial. For instance, is $(x+4)(x+3)$ a polynomial? We can know by expanding it to $x^2 + 7x + 12$ and verifying that yes, all coefficients are real and all degrees are positive integers. This is why there is a standard form to write polynomials, which appears in most textbooks as:
 
@@ -80,7 +80,7 @@ $\LARGE a_n x^n + a_{n-1} x^{n-1} + a_{n-2} x^{n-2} + ... + a_2 x^2 + a_1 x + a_
 
 This is an **nth-degree polynomial**. $n$ is an integer and all degrees are integers, and the terms are written in descending order of degree. $a_n, a_{n-1}, a_{n-2} ... a_2, a_1, a_0$ are all just constants (the subscripts are name tags telling which term they belong to.) We require $a_n$ to be nonzero, but any other constants can be zero. For instance, if the polynomial was $x^5 - x^2$, we have $a_5 = 1$, $a_2 = -1$, and $a_4 = a_3 = a_1 = a_0 = 0$. ALL polynomials fit this mold without exception. If something does not, it is not a polynomial.
 
-Polynomials in multiple variables require some tweaks in the definition, but these are consistent with the above rules. A monomial is the product of a real coefficient and one or more variables to natural powers. The degree of a monomial is the sum of the powers of the variables. For instance, $6x^5y^2z$ is a monomial, and its degree is $5+2+1 = 8$. A polynomial is still a sum of monomials and its degree is still the largest degree of any term. The degree of $4xyz + y^2 + w$ is 3. It's trickier to organize these, but in general it's possible to keep it in descending order of degree.
+Polynomials in multiple variables require some tweaks in the definition, but these are consistent with the above rules. A monomial is the product of a real coefficient and one or more variables to natural powers. The degree of a monomial is the sum of the powers of the variables. For instance, $6x^5y^2z$ is a monomial, and its degree is $5+2+1 = 8$. A polynomial is still a sum of monomials and its degree is still the largest degree of any term. The degree of $4xyz + y^2 + w - 7$ is 3. It's trickier to organize these, but in general it's possible to keep it in descending order of degree.
 
 ## Zero-Product Property
 If it's known that the product of two numbers is zero, what can be known about the numbers? A bit of thinking should lead us to the answer: at least one of the numbers must be zero. Or: If $ab=0$, then $a=0$ or $b=0$. This is called the zero-product property because zero is the ONLY product for which this property holds.
