@@ -23,7 +23,7 @@ _"How should I prepare?"_
 
 ## The cost of cheating
 
-Most of the students in my classes are studying to be engineers. I cannot think of a field where cheating is more dangerous. Bridge collapses, aircraft malfunctions, all are the result of multiple engineers cheating at their jobs. The cost is millions of dollars and priceless lives. One of the worst such disasters is the Hyatt Regency walkway collapse in 1981 in Kansas City, Missouri. You can read about it at the following links:
+Most of the students in my classes are studying to be engineers. I cannot think of a field where cheating is more dangerous. Bridge collapses, aircraft malfunctions, all are the result of multiple engineers cheating at their jobs (or forcing others to cheat!) The cost is millions of dollars and priceless lives. One of the worst such disasters is the Hyatt Regency walkway collapse in 1981 in Kansas City, Missouri. You can read about it at the following links:
 
 https://www.npr.org/2021/07/17/1016603199/one-of-the-deadliest-u-s-accidental-structural-collapses-happened-40-years-ago-t
 
