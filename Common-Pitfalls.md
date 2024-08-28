@@ -68,11 +68,11 @@ A **monomial** is a product of a real constant (the **coefficient**) and the var
 |:-:|:-:|
 | $2x^5$ <br> $5$ <br> $x$ <br> $-x^2$ <br> $\frac53x^9$ <br> $(\pi + \sqrt{2})x^{100}$ | $5+x$ <br> $x^{5/2}$ <br> $3/x$ <br> $\sqrt{x}$ <br> $5x^{-2}$ <br> $(3i+2)x$|
 
-A **polynomial** is a sum of one or more monomials, called **terms**. If there is even one non-monomial in the sum, the sum is not a polynomial. There are no exceptions. Complicating an expression with additional functions risks its polynomial status.
+A **polynomial** is a sum of one or more monomials, called **terms**. If there is even one non-monomial in the sum, the sum is not a polynomial. There are no exceptions. Complicating an expression with additional functions, or operations other than adding, risks its polynomial status.
 
 | Polynomials | Not polynomials |
 |:-:|:-:|
-|$x^5$ <br> $x+5.4$ <br> $5x^2 + 3x - \frac12$ <br> $9x^8 - 7x^6 + 5x^4 - 3x^2 + 2\pi x - 1$  | $x^{5/2} + \sqrt{x}$ <br> $x^3 - x^2 + x^{-1}$ <br> $\dfrac{x^2+1}{x^2-1}$ |
+|$x^5$ <br> $x+5.4$ <br> $5x^2 + 3x - \frac12$ <br> $9x^8 - 7x^6 + 5x^4 - 3x^2 + 2\pi x - 1$  | $x^{5/2} + \sqrt{x}$ <br> $x^3 - x^2 + x^{-1}$ <br> $\dfrac{x^2+1}{x^2-1}$ <br> (x^3 + 2x + 1)\sin x |
 
 Rewriting an expression can clarify or muddy whether it is a polynomial. For instance, is $(x+4)(x+3)$ a polynomial? We can know by expanding it to $x^2 + 7x + 12$ and verifying that yes, all coefficients are real and all degrees are positive integers. This is why there is a standard form to write polynomials, which appears in most textbooks as:
 
