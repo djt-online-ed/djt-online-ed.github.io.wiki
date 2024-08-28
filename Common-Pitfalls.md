@@ -72,7 +72,7 @@ A **polynomial** is a sum of one or more monomials, called **terms**. If there i
 
 | Polynomials | Not polynomials |
 |:-:|:-:|
-|$x^5$ <br> $x+5.4$ <br> $5x^2 + 3x - \frac12$ <br> $9x^8 - 7x^6 + 5x^4 - 3x^2 + 2\pi x - 1$  | $x^{5/2} + \sqrt{x}$ <br> $x^3 - x^2 + x^{-1}$ <br> $\dfrac{x^2+1}{x^2-1}$ <br> (x^3 + 2x + 1)\sin x |
+|$x^5$ <br> $x+5.4$ <br> $5x^2 + 3x - \frac12$ <br> $9x^8 - 7x^6 + 5x^4 - 3x^2 + 2\pi x - 1$  | $x^{5/2} + \sqrt{x}$ <br> $x^3 - x^2 + x^{-1}$ <br> $\dfrac{x^2+1}{x^2-1}$ <br> $(x^3 + 2x + 1)\sin x$ |
 
 Rewriting an expression can clarify or muddy whether it is a polynomial. For instance, is $(x+4)(x+3)$ a polynomial? We can know by expanding it to $x^2 + 7x + 12$ and verifying that yes, all coefficients are real and all degrees are positive integers. This is why there is a standard form to write polynomials, which appears in most textbooks as:
 
