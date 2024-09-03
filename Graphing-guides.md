@@ -28,7 +28,7 @@ Desmos doesn't yet have complex numbers built-in, but Geogebra does. The command
 
 **Piecewise functions:** Enter y = {condition1 : definition1, condition2 : definition2, ...} For instance, `y = {x<0: 1-x, x>0: x^2-1}`
 
-**Epsilon-Delta Limits:** https://www.desmos.com/calculator/idj6pnywxk
+**Epsilon-Delta Limits:** https://www.desmos.com/calculator/ccc0m7bgas
 
 ### Chapter 2
 
