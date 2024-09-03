@@ -28,6 +28,8 @@ Desmos doesn't yet have complex numbers built-in, but Geogebra does. The command
 
 **Piecewise functions:** Enter y = {condition1 : definition1, condition2 : definition2, ...} For instance, `y = {x<0: 1-x, x>0: x^2-1}`
 
+**Epsilon-Delta Limits:** https://www.desmos.com/calculator/idj6pnywxk
+
 ### Chapter 2
 
 **Derivative:** Define a function like `f(x) = x^2`. Then in another row, type `f'(x)` to see its derivative. Desmos also recognizes `d/dx (f(x))`.
