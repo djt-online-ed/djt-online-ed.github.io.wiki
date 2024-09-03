@@ -75,3 +75,7 @@ All work on this page is my own, created with the mentioned software. Full resol
 |![](https://djt-online-ed.github.io/art/mouse.png)|
 |:-:|
 |_Mouse_, Matlab <br> A few iterations of $w = z^{w^z}$|
+
+|![](https://djt-online-ed.github.io/art/taillight.png)|
+|:-:|
+|_Arrangement in a truck tail light_, Geogebra <br> Circles of radius 1/2 surrounding the origin and the fifth roots of $1+i$|
