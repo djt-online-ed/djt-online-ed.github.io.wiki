@@ -147,7 +147,7 @@ However, exponentiation is NOT commutative. That is, the solution to $x^2=9$ is 
 
 But even though exponentiation is not commutative, there is still a beautiful symmetry between roots, powers, and logarithms. I learned of this structure, called the Triangle of Power, [from this video.](https://www.youtube.com/watch?v=sULa9Lc4pck) In the picture below, the spatial relationship between these three numbers closely matches the three notations used to express the relationship.
 
-| |$\normalsize 3$ <br> $\normalsize 2 \Huge \Delta \normalsize 8$| |
+| |$3$ <br> $2 \Delta 8$| |
 |:-:|:-:|:-:|
 |Power|Log|Root|
 |$2^3=8$|$3=$ <br> $\log_2 8$|$2 = \sqrt[3]{8}$|
