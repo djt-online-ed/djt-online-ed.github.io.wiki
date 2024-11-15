@@ -92,9 +92,6 @@ From assorted sources, unless otherwise noted
 |![https://xkcd.com/2748/](https://imgs.xkcd.com/comics/radians_are_cursed.png)|
 |:-:|
 
-|![https://xkcd.com/2779/](https://imgs.xkcd.com/comics/exoplanet_high_5.png)|
-|:-:|
-
 |![https://xkcd.com/2821](https://imgs.xkcd.com/comics/path_minimization.png)|
 |:-:|
 
@@ -102,9 +99,6 @@ From assorted sources, unless otherwise noted
 |:-:|
 
 |![https://xkcd.com/2951](https://imgs.xkcd.com/comics/bad_map_projection_exterior_kansas.png)|
-|:-:|
-
-|![https://xkcd.com/2954](https://imgs.xkcd.com/comics/bracket_symbols.png)|
 |:-:|
 
 |![https://xkcd.com/2974](https://imgs.xkcd.com/comics/storage_tanks.png)|
