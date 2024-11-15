@@ -82,8 +82,7 @@ From assorted sources, unless otherwise noted
 
 ## Favorite XKCDs
 
-
-|![https://xkcd.com/2689/](https://imgs.xkcd.com/comics/fermats_first_theorem.png)|
+|![https://xkcd.com/2614/](https://imgs.xkcd.com/comics/2.png)|
 |:-:|
 
 |![https://xkcd.com/2735/](https://imgs.xkcd.com/comics/coordinate_plane_closure.png)|
