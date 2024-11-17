@@ -69,6 +69,8 @@ From assorted sources, unless otherwise noted
 |![](https://djt-online-ed.github.io/nonsense/basecase.jpg)|
 |:-:|
 
+|![](https://djt-online-ed.github.io/nonsense/taylor.jpg)|
+|:-:|
 
 ## Why to hire a mathematician
 
