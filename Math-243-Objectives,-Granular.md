@@ -140,6 +140,7 @@
 ### Chapter 11B (Provided: A list of convergence tests, but not their details; definitions of common Maclaurin series)
 
 11.5: Determine whether an alternating series converges or diverges.
+* Explain the difference between absolute and conditional convergence.
 
 11.6: Determine whether a series is absolutely convergent, using the ratio or root tests.
 
