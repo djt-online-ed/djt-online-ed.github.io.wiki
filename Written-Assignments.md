@@ -38,7 +38,7 @@ This was done on a desktop computer. Phones may behave differently or not at all
 
 Why do I require writing? An often overlooked aspect of mathematics is accurate communication. You are arguing a case. You are solving a problem. You are walking through your thought process with someone else in order to prove to them you are correct. But most importantly, you are proving to yourself and me that you know what you're doing.
 
-I'm aware of the tools that can solve just about any problem in our textbooks and on the online homework systems, showing all steps. By this point, LLM (Large language models) can turn text prompts into pictures in seconds, carry on a conversation, and write an essay -- including a math solution. But LLMs fundamentally operate by asking repeatedly "based on the last x words, which word is most likely to come next?" Any appearance of underlying logic that forms from this process is illusory. I asked one to do a simple algebra problem. See how many mistakes you can spot:
+By this point, LLM (Large language models) can turn text prompts into "pictures" in seconds, carry on a "conversation", and write an "essay" -- including a math solution. But LLMs fundamentally operate by asking repeatedly "based on the last x words, which word is most likely to come next?" Any appearance of underlying logic that forms from this process is illusory. I asked one to do a simple algebra problem. See how many mistakes you can spot:
 
 ![](https://djt-online-ed.github.io/written/aiwork.png)
 
