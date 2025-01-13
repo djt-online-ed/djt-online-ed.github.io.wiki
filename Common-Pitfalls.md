@@ -27,7 +27,7 @@ When doing work with a calculator, only round/approximate the FINAL answer, not 
 
 ## When to distribute
 
-One of the most common errors I see from algebra up through Calculus II is distributing. The distributive property is still true, but only for specific circumstances. In the order of operations, **Powers (and roots)** come before **Multiplying (and dividing)** which come before **Adding (and subtracting)**. An operation in this chain distributes over the operation immediately after it, but no further.
+One of the most common errors I see from algebra up through Calculus II is distributing. Some operations "distribute" over others, but some do not. In the order of operations, **Powers (and roots)** come before **Multiplying (and dividing)** which come before **Adding (and subtracting)**. An operation in this chain distributes over the operation immediately after it, but no further.
 
 |Examples|Rule|
 |:-:|:-:|
