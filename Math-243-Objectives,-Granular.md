@@ -20,9 +20,9 @@
 * State two properties involving the dot product.
 * Determine whether two vectors are orthogonal.
 
-12.3: Find the angle between two vectors. (Formula will be provided)
+12.3: Find the angle between two vectors.
 
-12.3: Find the vector projection and scalar projection of one vector onto another vector. (Formulas will be provided)
+12.3: Find the vector projection and scalar projection of one vector onto another vector.
 
 12.4: Find the cross product of two vectors.
 * Explain what the cross product represents.
