@@ -38,12 +38,8 @@ This was done on a desktop computer. Phones may behave differently or not at all
 
 Why do I require writing? An often overlooked aspect of mathematics is accurate communication. You are arguing a case. You are solving a problem. You are walking through your thought process with someone else in order to prove to them you are correct. But most importantly, you are proving to yourself and me that you know what you're doing.
 
-By this point, LLM (Large language models) can turn text prompts into "pictures" in seconds, carry on a "conversation", and write an "essay" -- including a math solution. But LLMs fundamentally operate by asking repeatedly "based on the last x words, which word is most likely to come next?" Any appearance of underlying logic that forms from this process is illusory. I asked one to do a simple algebra problem. See how many mistakes you can spot:
+By this point, LLMs (Large language models) have made major strides. They can turn text prompts into "pictures" in seconds, carry on a "conversation", and write an "essay" -- including a math solution. But LLMs fundamentally operate by asking repeatedly "based on the last x words, which word is most likely to come next?" Any appearance of thought or logic that forms from this process is illusory. The main question you should ask about anything an LLM says is "How do I know that this is correct?"
 
-![](https://djt-online-ed.github.io/written/aiwork.png)
+In all my courses, no electronics of any kind are allowed on written in-class tests. Whatever resources you use in the meantime, whether online tutorial videos, LLMs, or anything not yet invented, make sure it is serving your understanding and ability to do the objectives. I design assignments to be obstacle courses to test the objectives you have just learned about. If you cannot do the obstacle course yourself, you will not be ready for the test. There is no replacement for doing the work.
 
-Keep in mind that in all my courses, no electronics of any kind are allowed on written in-class tests.
-
-Whatever resources you use in the meantime, whether online tutorial videos or anything not yet invented, make sure it is serving your ability to do the objectives. I design assignments to be obstacle courses to test the objectives you have just learned about. If you cannot do the obstacle course yourself, you will not be ready for the test. There is no replacement for doing the work.
-
-AI and other tools would not exist without humans. They are nothing more than math. If you learn math, you will understand exactly how AI works and what its limitations are. With enough work, you will even be able to create your own models to assist you in specific goals. 
+LLMs and other tools would not exist without humans. They are nothing more than math. If you learn math, you will understand exactly how AI works and what its limitations are. With enough work, you will even be able to create your own models to assist you in specific goals.
