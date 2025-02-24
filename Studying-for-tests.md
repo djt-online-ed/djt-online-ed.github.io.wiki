@@ -11,6 +11,22 @@ Let's suppose we had as an objective "Add fractions (without a calculator)", and
 
 I do try to provide a list of review problems from the book before every test. These are aligned with the objectives, and the test is aligned with the objectives. Though the two sets of problems may have little surface overlap, they both require the same concepts. 
 
+_"What is the least amount I need to score on (test) to get (grade)?"_
+
+First, I want to encourage you away from this kind of thinking. Having a minimum in mind encourages the brain to aim for that minimum. Aim high. Do your absolute best. Don't settle!<br>
+But you can figure your grade at any time, and even include some unknowns.<br>
+Suppose the syllabus said the grade breakdown is 10% attendance, 40% homework, 20% tests, and 30% final,<br>
+and your overall scores in these categories were 93%, 81%, 67%, and 50% respectively.<br>
+Express each percent as a decimal, and take the inner/dot product of categories and scores:
+
+.1 * .93 + .4 * .81 + .2 * .67 + .3 * .5 = .701 = 70.1% which, depending on the course or major, _may or may not be considered passing!_ (Some courses require a solid C, not just a C-.)
+
+If we are hoping to achieve at least an 85% in the course, we are looking for a value of x satisfying:
+
+.1 * .93 + .4 * .81 + .2 * .67 + .3 * x = .85
+
+I'll let you figure out what x should be.
+
 _"How should I prepare?"_
 
 * Study the objectives. I write all notes, homework, reviews, and tests based on the objectives list in the syllabus. 
