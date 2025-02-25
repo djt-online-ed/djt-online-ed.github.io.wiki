@@ -4,10 +4,21 @@ _"How many questions will be on the test?"_
 
 A reasonable amount. Some questions are quick but others will take more work, which is why number of questions isn't the best measurement. I usually plan for 2 pages (1 front and back) per 25 minutes of class time. Some people will finish quicker than others, but everybody gets the whole period. There's no extra credit for speed. If someone finishes in the first 10 minutes, they might have aced it or they might have given up. Don't compare yourself to others in this regard.
 
+_"What will the test be like?"_
+
+It depends on the course, but most objectives are about doing short answer computation. Suppose we had as an objective "Add fractions (without a calculator)". There would be a problem on the test that looked like:
+
+
+1. Add: 1/4 + 3/5
+
+
+...followed by an inch or two of space. Use the space to do whatever amount of work you are comfortable with. Some problems require work to be shown, others don't. But the more work you show, the greater your chance of partial credit.
+
 _"Is there a study guide?"_
 
-I don't give what are commonly called "study guides" in my courses. Here's why.
-Let's suppose we had as an objective "Add fractions (without a calculator)", and that the study guide had the problem 1/4 + 3/5. If I ever did do study guides, you can bet that I will not put that problem, unchanged, on the test. Some teachers do, and this causes students to become overly reliant on the study guide, memorizing specific problems but not really learning the broader objective. On the test I may give you the problem 7/6 + 9/10. Would you be able to add the fractions, and not be too concerned about the improper addend or sum, and would you notice that the LCM is 30 and not 60, a technique not used in 1/4 + 3/5? And if I gave 2/7 + 3/7, would you be able to recognize immediately that no adjustment needs to be done to the denominators? "Add fractions", like all objectives, has nuances to it. **Learn the objective, not the problem!**
+I don't give what are commonly called "study guides" in my courses because in my experience, _students actually tend to do worse_ on tests with study guides than without. They become overly reliant on the study guide, memorizing specific problems but not really learning the broader objective. 
+
+Keeping with "Add fractions" objective, let's say the study guide had the problem 1/4 + 3/5. If the test problem were 7/6 + 9/10, would you be able to add the fractions, and not be too concerned about the improper addend or sum, and would you notice that the LCM is 30 and not 60, a technique not used in 1/4 + 3/5? And if I gave 2/7 + 3/7, would you be able to recognize immediately that no adjustment needs to be done to the denominators? "Add fractions", like all objectives, has nuances to it. **Learn the objective, not the problem!**
 
 I do try to provide a list of review problems from the book before every test. These are aligned with the objectives, and the test is aligned with the objectives. Though the two sets of problems may have little surface overlap, they both require the same concepts. 
 
