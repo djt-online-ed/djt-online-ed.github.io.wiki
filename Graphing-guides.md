@@ -54,6 +54,10 @@ Desmos doesn't yet have complex numbers built-in, but Geogebra does. The command
 
 **Solids of revolution about y-axis:** https://www.desmos.com/calculator/wakzxtsxwb
 
+### Chapter 7
+
+**Simpson's Rule:** https://www.desmos.com/calculator/cdgj6pgeni
+
 ### Chapter 9
 
 **Slope field generator:** https://www.desmos.com/calculator/tmi3vk4r84
