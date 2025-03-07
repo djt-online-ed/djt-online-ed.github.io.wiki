@@ -21,7 +21,7 @@ From assorted sources, unless otherwise noted
 |![](https://djt-online-ed.github.io/nonsense/idtheft.jpg)|
 |:-:|
 
-|![](https://djt-online-ed.github.io/nonsense/tomgauld dangerous.jpg)|
+|![](https://djt-online-ed.github.io/nonsense/tomgauld_dangerous.jpg)|
 |:-:|
 
 |![](https://djt-online-ed.github.io/nonsense/mathalign.png)|
