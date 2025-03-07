@@ -3,6 +3,10 @@ From assorted sources, unless otherwise noted
 |![](https://djt-online-ed.github.io/nonsense/parking.jpeg)|
 |:-:|
 
+|![](https://djt-online-ed.github.io/nonsense/ailike.png)|
+|:-:|
+|Yes, I am familiar with AI and I can absolutely tell|
+
 |![](https://djt-online-ed.github.io/nonsense/cakecutting.jpg)|
 |:-:|
 |Just don't bring up [0.999...](https://en.wikipedia.org/wiki/0.999...)|
@@ -15,6 +19,9 @@ From assorted sources, unless otherwise noted
 |Every so often a controversial math problem will make the rounds on social media, which usually boils down to order of operations. It demonstrates the need for clarity in mathematics communication. This is my favorite variation; the order of operations hasn't changed, but this will only make sense if you know about factorials.|
 
 |![](https://djt-online-ed.github.io/nonsense/idtheft.jpg)|
+|:-:|
+
+|![](https://djt-online-ed.github.io/nonsense/tomgauld dangerous.jpg)|
 |:-:|
 
 |![](https://djt-online-ed.github.io/nonsense/mathalign.png)|
