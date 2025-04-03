@@ -102,3 +102,18 @@ How to use:
 
 [Inverse trig facts](https://djt-online-ed.github.io/practice/invtrig.html)
 
+## Free infinite calculus practice!
+
+I am often asked for additional practice with derivatives. Once you have covered the Chain Rule (section 2.5 in Stewart), you have unlocked the ability to practice calculus, forever, for free. No book needed, just internet access. Here is how:
+
+Step 1: Make up a function f(x). Make it as simple or complex as you want. Build it out of the functions you know the derivative rules for. (Let all exponents be real numbers for now, not expressions in x.)
+
+Step 2: Derive it.
+
+Step 3: Check your answer by going to Wolframalpha.com, entering the function, and scrolling down to "Derivative", or enter "Derivative of" your function. Your answer might look different but still be correct. Determine using algebra whether you have an equivalent answer to Wolframalpha's.
+
+Repeat as often as needed. Challenge yourself and get experimental. Build a familiarity with the language.
+
+
+
+
