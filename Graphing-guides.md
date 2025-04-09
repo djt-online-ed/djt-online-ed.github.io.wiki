@@ -28,7 +28,7 @@ Desmos doesn't yet have complex numbers built-in, but Geogebra does. The command
 
 **Piecewise functions:** Enter y = {condition1 : definition1, condition2 : definition2, ...} For instance, `y = {x<0: 1-x, x>0: x^2-1}`
 
-**Epsilon-Delta Limits:** https://www.desmos.com/calculator/ccc0m7bgas
+**Epsilon-Delta Limits:** https://www.desmos.com/calculator/ccc0m7bgas by me
 
 ### Chapter 2
 
@@ -84,7 +84,7 @@ Desmos doesn't yet have complex numbers built-in, but Geogebra does. The command
 
 ### Chapter 11
 
-**Sequences and series:** https://www.desmos.com/calculator/nsuoj2xxed
+**Sequences and series:** https://www.desmos.com/calculator/nsuoj2xxed by me
 
 ### Chapter 12
 
@@ -112,7 +112,7 @@ In Desmos 3D: https://www.desmos.com/3d
 
 **Vector function trace point:** Enter in a new row the vector function as above, but with capital T in place of every t. Create a slider for T when prompted. Drag (or animate) the slider for T to move the point along the curve. (Note this will conflict with the unit tangent T(t) if you use this in the same graph.)
 
-**Tangent line, 3D:** https://www.desmos.com/3d/03zquqd09z
+**Tangent line, 3D:** https://www.desmos.com/3d/03zquqd09z by me
 
 **TNB/Frenet frame:** https://www.desmos.com/3d/1513142bf3
 
@@ -126,17 +126,17 @@ In Desmos 3D: https://www.desmos.com/3d
 
 **Contour plot:** https://www.desmos.com/3d/a92807f241
 
-**Partial derivatives, tangent plane, directional derivatives:** https://www.desmos.com/3d/ae3izhvyk6
+**Partial derivatives, tangent plane, directional derivatives:** https://www.desmos.com/3d/ae3izhvyk6 by me
 
 ### Chapter 15
 
-**Double integrals:** https://www.desmos.com/3d/vkhldtondp
+**Double integrals:** https://www.desmos.com/3d/vkhldtondp by me
 
-**Double integrals, general regions:** https://www.desmos.com/3d/wb5ayi7z9p
+**Double integrals, general regions:** https://www.desmos.com/3d/wb5ayi7z9p by me
 
 ### Chapter 16
 
-**2D Vector fields, line integrals, div/curl:** https://www.desmos.com/calculator/53riovzicf
+**2D Vector fields, line integrals, div/curl:** https://www.desmos.com/calculator/53riovzicf by me
 
 **3D Vector fields:** https://www.geogebra.org/m/u3xregNW
 
