@@ -84,9 +84,7 @@ Desmos doesn't yet have complex numbers built-in, but Geogebra does. The command
 
 ### Chapter 11
 
-**Sequences:** Ordinary sequence notation looks like $a_n$, but Desmos doesn't recognize this as a sequence. Type, for instance, `a(n) = 1/n` (All sequences are just a special kind of function.) On another row enter `N = [1,2,...,40]`. On another row enter `(N, a(N))`. You can compare this with another sequence, for instance, `b(n) = 1/sqrt(n)` and then `(N,b(N))`.
-
-**Series:** Follow the instructions for sequences above. Then enter `s(m) = sum` to create a Sigma. Enter `n=1` in the lower bound. Select the upper bound and type `m`. To the right of the Sigma, enter `a(n)`. On a new row type `(N, s(N))`. Change a(n) to compare various sequences to their summations.
+**Sequences and series:** https://www.desmos.com/calculator/nsuoj2xxed
 
 ### Chapter 12
 
