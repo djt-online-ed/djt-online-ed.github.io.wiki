@@ -91,6 +91,15 @@ From assorted sources, unless otherwise noted
 
 ## Favorite XKCDs
 
+|![https://xkcd.com/2529/](https://imgs.xkcd.com/comics/unsolved_math_problems.png)
+|:-:|
+
+|![https://xkcd.com/2586/](https://imgs.xkcd.com/comics/greek_letters.png)
+|:-:|
+
+|![https://xkcd.com/2597/](https://imgs.xkcd.com/comics/salary_negotiation.png)
+|:-:|
+
 |![https://xkcd.com/2614/](https://imgs.xkcd.com/comics/2.png)|
 |:-:|
 
