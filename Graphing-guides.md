@@ -50,7 +50,7 @@ Desmos doesn't yet have complex numbers built-in, but Geogebra does. The command
 
 ### Chapter 5
 
-**Solids of revolution about x-axis:** https://www.desmos.com/3d/sr3ecvnvu3 by me
+**Solids of revolution about x-axis:** https://www.desmos.com/3d/hiiqxbmftm by me
 
 **Solids of revolution about y-axis:** https://www.desmos.com/calculator/wakzxtsxwb
 
