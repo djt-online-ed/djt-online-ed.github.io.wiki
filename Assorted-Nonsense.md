@@ -100,7 +100,7 @@ From assorted sources, unless otherwise noted
 |![https://xkcd.com/2597/](https://imgs.xkcd.com/comics/salary_negotiation.png)
 |:-:|
 
-|![https://xkcd.com/2614/](https://imgs.xkcd.com/comics/2.png)|
+|![https://xkcd.com/2681/](https://imgs.xkcd.com/comics/archimedes_principle.png)|
 |:-:|
 
 |![https://xkcd.com/2735/](https://imgs.xkcd.com/comics/coordinate_plane_closure.png)|
