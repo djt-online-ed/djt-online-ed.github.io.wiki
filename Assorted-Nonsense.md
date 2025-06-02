@@ -3,9 +3,8 @@ From assorted sources, unless otherwise noted
 |![](https://djt-online-ed.github.io/nonsense/parking.jpeg)|
 |:-:|
 
-|![](https://djt-online-ed.github.io/nonsense/ailike.png)|
+|![](https://djt-online-ed.github.io/nonsense/noone.jpg)|
 |:-:|
-|Yes, I am familiar with AI and I can absolutely tell|
 
 |![](https://djt-online-ed.github.io/nonsense/cakecutting.jpg)|
 |:-:|
