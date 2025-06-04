@@ -1,5 +1,3 @@
-![](https://djt-online-ed.github.io/positive.png)
+##Moved again!
 
-Welcome to my faculty website. You can explore its pages in the sidebar to the right.
-
-This site is best viewed on a desktop/laptop. Equations may not render on phones.
+My faculty website has moved back to [https://djt-online-ed.github.io](https://djt-online-ed.github.io)
